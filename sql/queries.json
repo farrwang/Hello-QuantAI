@@ -1,0 +1,122 @@
+[
+  {
+    "no": 1,
+    "z": "一年有几份年报",
+    "e": "Count annual filings",
+    "hz": "把起始年份从 2012 改到 2013，看看少了几行。",
+    "he": "Move the start year from 2012 to 2013. How many rows disappear?",
+    "sql": "SELECT code, COUNT(*) AS n,\n       MIN(fy) AS first_year, MAX(fy) AS last_year,\n       COUNT(DISTINCT accession) AS filings\nFROM annual\nWHERE fy >= 2012\nGROUP BY code\nORDER BY code;"
+  },
+  {
+    "no": 2,
+    "z": "同行的利润率",
+    "e": "Compare margins",
+    "hz": "把财年改为 2023，比较最高值属于谁。",
+    "he": "Change the fiscal year to 2023 and find the leader.",
+    "sql": "SELECT code, fy, available,\n       ROUND(100.0 * operating_usd /\n             NULLIF(revenue_usd, 0), 3) AS margin_pct\nFROM annual\nWHERE fy = 2024\nORDER BY margin_pct DESC, code;"
+  },
+  {
+    "no": 3,
+    "z": "少了一年怎么办",
+    "e": "Mind the missing year",
+    "hz": "删去模拟缺年条件，再看 2022 年同比。",
+    "he": "Restore the excluded year and inspect 2022 growth.",
+    "sql": "WITH seq AS (\n  SELECT code, fy, revenue_usd,\n         LAG(fy) OVER w AS prev_fy,\n         LAG(revenue_usd) OVER w AS prior\n  FROM annual\n  WHERE code = 'PEP' AND fy <> 2021\n  WINDOW w AS (PARTITION BY code ORDER BY fy)\n)\nSELECT fy, prev_fy,\n       CASE WHEN prev_fy = fy - 1\n            THEN ROUND(100.0*(revenue_usd-prior)\n                       / NULLIF(prior, 0), 3)\n       END AS yoy_pct\nFROM seq WHERE fy >= 2019\nORDER BY fy;"
+  },
+  {
+    "no": 4,
+    "z": "报价日与代码",
+    "e": "Look up a ticker",
+    "hz": "改成 2024 年最后一天。BOT 还在哪个市场有效？",
+    "he": "Try the last day of 2024. Which venues still use BOT?",
+    "sql": "WITH input(d) AS (VALUES ('2025-01-01'))\nSELECT i.issuer_id, l.venue, h.listing_id,\n       l.instrument_id, h.symbol\nFROM symbol_history h\nJOIN listing l USING(listing_id)\nJOIN instrument i USING(instrument_id)\nCROSS JOIN input\nWHERE h.symbol='BOT' AND h.valid_from<=d\n  AND (h.valid_to IS NULL OR d<h.valid_to)\nORDER BY l.venue, h.listing_id;"
+  },
+  {
+    "no": 5,
+    "z": "一笔收入变三笔",
+    "e": "One sale counted three times",
+    "hz": "这个查询故意犯错。试着去掉两张维表，改用 EXISTS。",
+    "he": "This query contains a mistake. Replace the expanding joins with EXISTS.",
+    "sql": "SELECT h.issuer_id, COUNT(*) AS copies,\n       SUM(h.amount) AS reported_by_join\nFROM history h\nJOIN instrument i ON i.issuer_id=h.issuer_id\nJOIN listing l ON l.instrument_id=i.instrument_id\nWHERE h.issuer_id='LAB' AND h.metric_id='sales'\n  AND h.source_id='LAB-24' AND h.end_on='2024-12-31'\nGROUP BY h.issuer_id;"
+  },
+  {
+    "no": 6,
+    "z": "只问有没有挂牌",
+    "e": "Use a semijoin",
+    "hz": "对照上题，检查公司有三个挂牌时收入为何只算一次。",
+    "he": "Compare with Q5. Why does income appear once for three listings?",
+    "sql": "SELECT h.issuer_id, h.amount, h.currency\nFROM history h\nWHERE h.issuer_id='LAB' AND h.metric_id='sales'\n  AND h.source_id='LAB-24' AND h.end_on='2024-12-31'\n  AND EXISTS (\n    SELECT 1 FROM instrument i\n    JOIN listing l USING(instrument_id)\n    WHERE i.issuer_id=h.issuer_id\n  );"
+  },
+  {
+    "no": 7,
+    "z": "更正何时可见",
+    "e": "When a correction appears",
+    "hz": "把观察日改成 3 月 10 日和 14 日，留意两条记录何时一致。",
+    "he": "Move the date to March 10 and 14. When do the two views agree?",
+    "sql": "WITH modes(mode) AS (VALUES ('public'),('local')),\ncut(d) AS (VALUES ('2025-03-12')),\nranked AS (\n  SELECT mode, d, source_id, amount, available_on, recorded_on,\n         ROW_NUMBER() OVER (\n           PARTITION BY mode\n           ORDER BY available_on DESC, filed DESC, source_id DESC\n         ) AS rn\n  FROM history CROSS JOIN modes CROSS JOIN cut\n  WHERE issuer_id='LAB' AND metric_id='sales'\n    AND start_key='2024-01-01' AND end_on='2024-12-31'\n    AND scope='group' AND member='all' AND currency='USD'\n    AND map_version='v1' AND available_on<=d\n    AND (mode='public' OR recorded_on<=d)\n)\nSELECT mode, d, source_id, amount, available_on, recorded_on\nFROM ranked WHERE rn=1 ORDER BY mode;"
+  },
+  {
+    "no": 8,
+    "z": "更正只改了收入",
+    "e": "A partial amendment",
+    "hz": "尝试只保留最新一份文件，观察营业利润会怎样。",
+    "he": "Keep only the most recent filing and inspect operating income.",
+    "sql": "WITH candidates AS (\n  SELECT metric_id, amount, source_id,\n         ROW_NUMBER() OVER (\n           PARTITION BY metric_id\n           ORDER BY available_on DESC, filed DESC, source_id DESC\n         ) AS rn\n  FROM history\n  WHERE issuer_id='LAB' AND metric_id IN ('sales','op')\n    AND start_key='2024-01-01' AND end_on='2024-12-31'\n    AND scope='group' AND member='all' AND currency='USD'\n    AND map_version='v1' AND available_on<='2025-03-14'\n    AND recorded_on<='2025-03-14'\n)\nSELECT a.source_id AS sales_src, b.source_id AS op_src,\n       a.amount AS sales, b.amount AS op,\n       ROUND(100.0*b.amount/NULLIF(a.amount,0),4) AS margin_pct\nFROM candidates a LEFT JOIN candidates b\n  ON b.metric_id='op' AND b.rn=1\nWHERE a.metric_id='sales' AND a.rn=1;"
+  },
+  {
+    "no": 9,
+    "z": "持仓何时公开",
+    "e": "Holdings disclosure",
+    "hz": "改为 4 月 25 日。如果没有记录，是否一定空仓？",
+    "he": "Use April 25. Does an empty result imply an empty portfolio?",
+    "sql": "WITH input(d) AS (VALUES ('2025-04-26'))\nSELECT doc.issuer_id AS fund_id, h.portfolio_on,\n       doc.available_on, h.instrument_id,\n       h.quantity, h.weight_ppm/10000.0 AS weight_pct\nFROM holding h\nJOIN document doc ON h.report_id=doc.source_id\nCROSS JOIN input\nWHERE doc.issuer_id='FND' AND h.portfolio_on='2025-03-31'\n  AND doc.available_on<=d AND doc.recorded_on<=d\nORDER BY h.instrument_id;"
+  },
+  {
+    "no": 10,
+    "z": "价格为何减半",
+    "e": "A price cut in half",
+    "hz": "对照一股旧股能换到几股新股。跨市场连表为何危险？",
+    "he": "Inspect shares received per old share. Why keep one listing throughout?",
+    "sql": "SELECT b.listing_id, b.trade_day,\n       p.close_cents AS old_px, b.close_cents AS new_px,\n       a.shares_new, a.shares_old,\n       1.0*b.close_cents/p.close_cents-1 AS raw_return,\n       (1.0*b.close_cents*a.shares_new/a.shares_old\n        + a.cash_old_cents)/p.close_cents-1 AS adjusted\nFROM bar b\nJOIN listing l USING(listing_id)\nJOIN corporate_action a ON a.instrument_id=l.instrument_id\n  AND a.ex_date=b.trade_day AND a.currency=l.quote_ccy\nJOIN bar p ON p.listing_id=b.listing_id\n  AND p.source=b.source AND p.series=b.series\n  AND p.trade_day='2025-04-01'\nWHERE b.series='raw' AND b.trade_day='2025-04-02'\n  AND b.listing_id='L1';"
+  },
+  {
+    "no": 11,
+    "z": "年报和讨论段落",
+    "e": "Match text to a filing",
+    "hz": "将 LEFT JOIN 换成 JOIN，看哪些年份消失。",
+    "he": "Change LEFT JOIN to JOIN. Which years vanish?",
+    "sql": "SELECT a.fy, COUNT(*) AS annual_rows,\n       COUNT(m.accession) AS text_rows,\n       SUM(m.hits) AS matched_sentences\nFROM annual a\nLEFT JOIN discussion m ON a.code=m.code\n  AND a.fy=m.fy AND a.accession=m.accession\nGROUP BY a.fy\nORDER BY a.fy;"
+  },
+  {
+    "no": 12,
+    "z": "一个截面的三列特征",
+    "e": "A feature snapshot",
+    "hz": "切换到 2023 财年，把判断日改到 2024-06-30。",
+    "he": "Try FY2023 and move the decision date to 2024-06-30.",
+    "sql": "WITH inputs(fy,d) AS (VALUES (2022,'2023-06-30'))\nSELECT a.code, a.fy,\n       ROUND(1.0*a.operating_usd/a.revenue_usd,6) AS margin,\n       ROUND(1.0*a.revenue_usd/p.revenue_usd-1,6) AS growth,\n       ROUND(1.0*m.hits/m.sentences,6) AS pressure\nFROM annual a JOIN inputs i ON i.fy=a.fy\nJOIN annual p ON p.code=a.code AND p.fy=a.fy-1\nJOIN discussion m ON a.code=m.code\n  AND m.fy=a.fy AND m.accession=a.accession\nWHERE a.available<=i.d AND p.available<=i.d\n  AND p.revenue_usd>0 AND a.revenue_usd>0 AND m.sentences>0\nORDER BY a.code;"
+  },
+  {
+    "no": 13,
+    "z": "今天能知道几份答案",
+    "e": "How many labels are known?",
+    "hz": "把观察日改成 2023-02-15。2021 财年的预测中，有几个已经能评分？",
+    "he": "Try February 15, 2023. How many forecasts based on FY2021 can be scored?",
+    "sql": "WITH config(d) AS (VALUES ('2023-06-30')),\nx AS (\n  SELECT a.code, a.fy, d,\n         ((a.fy+1)||'-06-30') AS origin\n  FROM annual a CROSS JOIN config\n  JOIN annual p ON p.code=a.code AND p.fy=a.fy-1\n  JOIN discussion m ON m.code=a.code AND m.fy=a.fy\n    AND m.accession=a.accession\n  WHERE p.available<=((a.fy+1)||'-06-30')\n    AND a.available<=((a.fy+1)||'-06-30')\n    AND m.sentences>0 AND ((a.fy+1)||'-06-30')<=d\n)\nSELECT x.fy, COUNT(*) AS eligible,\n       COUNT(y.available) AS known_targets\nFROM x LEFT JOIN annual y\n  ON y.code=x.code AND y.fy=x.fy+1\n  AND y.available>x.origin AND y.available<=x.d\nGROUP BY x.fy ORDER BY x.fy;"
+  },
+  {
+    "no": 14,
+    "z": "平均利润率该怎么算",
+    "e": "Which average margin?",
+    "hz": "换一年，对比按公司等权与按收入加权的结果。",
+    "he": "Change the year. Compare equal and revenue weights.",
+    "sql": "SELECT fy,\n       ROUND(AVG(100.0*operating_usd/revenue_usd),4) AS equal_pct,\n       ROUND(100.0*SUM(operating_usd)/SUM(revenue_usd),4) AS pooled_pct\nFROM annual\nWHERE fy=2024 AND revenue_usd>0\nGROUP BY fy;"
+  },
+  {
+    "no": 15,
+    "z": "峰值必须在前",
+    "e": "The peak must come first",
+    "hz": "把最后一行改成 200，再看过去的回撤是否改变。",
+    "he": "Change the last mark to 200. Should past drawdowns change?",
+    "sql": "WITH path(t,wealth) AS (\n  VALUES (0,100.0),(1,125.0),(2,100.0),(3,80.0),(4,105.0)\n), high AS (\n  SELECT t, wealth, MAX(wealth) OVER (\n    ORDER BY t ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW\n  ) AS peak\n  FROM path\n)\nSELECT t, wealth, peak, ROUND(100*(wealth/peak-1),3) AS dd_pct\nFROM high ORDER BY t;"
+  }
+]

@@ -1,0 +1,33 @@
+# Pre-analysis plan for a forecast study
+
+Worked example · project-lab#design
+
+Source　code/data/protocol.json
+
+## 1. Protocol ID, type and freeze
+
+cost-test-v1. Local retrospective teaching protocol. Reserved data can be opened. No external registration or prospective trial.
+
+## 2. Falsifiable claim
+
+Adding the share of cost-pressure sentences reduces Brier loss on next-year margin direction.
+
+## 3. Universe, grouping and coverage
+
+Eight US nonfinancial firms selected retrospectively. Development inputs 2013–2021. Reserve 2022 and 2023. Match complete text rows across all methods.
+
+## 4. Forecast origin and label timing
+
+June 30 after the input year. Train on labels known by then. A strict rise in original annual operating margin scores 1, otherwise 0. Unconfirmed outcomes remain pending.
+
+## 5. Comparators and fixed parameters
+
+Training frequency, financial logistic regression and a single extra text feature. Fixed slope penalty 1. Fit scaling on training only.
+
+## 6. Primary score and failure rule
+
+Average paired Brier differences, augmented minus financial. Only a negative value improves this sample. Report yearly results, errors and sensitivity.
+
+## 7. Deviations and next step
+
+Disclose early viewing or vocabulary changes. Label reproduction or exploration. Find later periods for evaluation.

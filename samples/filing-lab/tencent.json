@@ -1,0 +1,102 @@
+{
+  "fund": "005827",
+  "code": "00700",
+  "cut": "2025-01-22",
+  "period": "2024-12-31",
+  "availability": "sent + 1 calendar day, end of day (simulated)",
+  "year_end": {
+    "code": "00700",
+    "period": "2024-12-31",
+    "source": "2024Q4",
+    "scope": "TOP10",
+    "ref": {
+      "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250121/易方达蓝筹精选混合型证券投资基金2024年第4季度报告.pdf",
+      "section": "§5.3.1",
+      "rank": 1,
+      "sent": "2025-01-21"
+    },
+    "status": "OBSERVED",
+    "shares": 9570000,
+    "cny": "3695538567.6",
+    "pct": "9.855380343508693309322054211",
+    "shown_bp": 986
+  },
+  "quarterly_top10": {
+    "status": "OK",
+    "stock": "00700",
+    "before": {
+      "quarter": "2024Q3",
+      "rank": 4,
+      "shares": 9700000,
+      "value": "3889077589.80",
+      "assets": "43834973699.32",
+      "units": "22685130438.86",
+      "price_cny": "400.935834",
+      "pct": "8.872088338586890040046701003",
+      "printed_pct": "8.87",
+      "per10k": "4.275928686477262270597024567",
+      "nav_unit": "1.932321871256687688379570277",
+      "name": "腾讯控股"
+    },
+    "after": {
+      "quarter": "2024Q4",
+      "rank": 1,
+      "shares": 9570000,
+      "value": "3695538567.60",
+      "assets": "37497675774.98",
+      "units": "21517386225.77",
+      "price_cny": "386.15868",
+      "pct": "9.855380343508693309322054211",
+      "printed_pct": "9.86",
+      "per10k": "4.447566214403226106283711320",
+      "nav_unit": "1.742668713641038206093565650",
+      "name": "腾讯控股"
+    },
+    "change": {
+      "shares": -130000,
+      "value": "-193539022.20",
+      "pct": "0.983292004921803269275353208",
+      "per10k": "0.171637527925963835686686753",
+      "units": "-1167744213.09",
+      "assets": "-6337297924.34",
+      "price_cny": "-14.777154"
+    },
+    "refs": [
+      {
+        "id": "2024Q3",
+        "fund": "005827",
+        "sent": "2024-10-25",
+        "asof": "2024-09-30",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20241025/易方达蓝筹精选混合型证券投资基金2024年第3季度报告.pdf",
+        "section": "§2, §3.1, §5.3.1",
+        "rank": 4
+      },
+      {
+        "id": "2024Q4",
+        "fund": "005827",
+        "sent": "2025-01-21",
+        "asof": "2024-12-31",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250121/易方达蓝筹精选混合型证券投资基金2024年第4季度报告.pdf",
+        "section": "§2, §3.1, §5.3.1",
+        "rank": 1
+      }
+    ],
+    "effects_pp": {
+      "shares": "-0.1265139000528234104355525305",
+      "price_cny": "-0.352189366790047687649892713",
+      "assets": "1.461995271764674367360798452"
+    }
+  },
+  "review": {
+    "weight_up": "SUPPORTED",
+    "shares_up": "CONTRADICTED",
+    "per_unit_up": "SUPPORTED",
+    "manager_bullish": "UNIDENTIFIED"
+  },
+  "included": [
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4"
+  ]
+}

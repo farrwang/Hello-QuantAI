@@ -1,0 +1,28 @@
+# Does text lower probability errors?
+
+Development · a0f08f863eec · Historical replay
+
+Forecast each June 30 after the input FY. The event is a strict improvement in the next original 10-K operating margin. Refit each year on resolved labels.
+
+| Input FY | Cases | Events | Rate | Finance | With text | Difference |
+|---|---:|---:|---:|---:|---:|---:|
+| 2016 | 8 | 6 | 0.272569 | 0.312450 | 0.313577 | +0.001127 |
+| 2017 | 8 | 3 | 0.258789 | 0.287752 | 0.279738 | -0.008015 |
+| 2018 | 8 | 4 | 0.250000 | 0.237922 | 0.283431 | +0.045509 |
+| 2019 | 8 | 5 | 0.250000 | 0.263435 | 0.264512 | +0.001076 |
+| 2020 | 8 | 4 | 0.250319 | 0.276392 | 0.276597 | +0.000206 |
+| 2021 | 8 | 1 | 0.261963 | 0.287334 | 0.281546 | -0.005788 |
+| All | 48 | 23 | 0.257273 | 0.277548 | 0.283233 | +0.005686 |
+
+Difference is mean Brier with text minus finance-only. Negative favors text.
+Text lowered loss in 23 of 48 cases.
+
+- Omit one scoring vintage · -0.002279 … +0.008426
+- Omit one issuer from scoring · +0.001189 … +0.008568
+- Refit without Hershey · n=42 · +0.004307
+- Refit without grid rows · n=48 · +0.006162
+- Refit without rows touching flagged events, ex post · n=47 · +0.006478
+
+These ranges are sensitivity checks. Firms share shocks, windows overlap and selection is retrospective. The study cannot establish broad effects, causality or tradability.
+
+Inspect scores.csv for paired differences. Match the unscored forecasts.csv to training times, sample IDs and coefficients in folds.json.

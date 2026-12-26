@@ -1,0 +1,157 @@
+# 数据与口径 / Sources and conventions
+
+## ko.csv, ko_statements.csv
+
+[The Coca-Cola Company, FY 2024 Form 10-K, accession 0000021344-25-000011](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm), filed 2025-02-20. The examples use a next-calendar-day convention, 2025-02-21. The 2023 column is from that same filing. Both financial years end December 31. Dollar amounts in millions. Selected facts transcribed for study, not a live or complete feed. ko_statements.csv covers consolidated income, balance sheets and cash flows (Item 8), plus fairlife remeasurement in Other Operating Charges (Item 7). Balance sheet facts are at year-end. Cash flow numbers are signed except capex, the positive magnitude of purchases of property, plant and equipment. Expenses in the income bridge are positive deductions. Parent and minority amounts are signed.
+
+可口可乐 2024 年报，比较列来自同一份文件，实验于 2025 年 2 月 21 日起可见。金额为百万美元。第 8 项摘录合并利润表、资产负债表和现金流量表，第 7 项补充 fairlife 重估额。资产负债表是年末时点，其余财务流量覆盖完整财年。现金流按带符号金额记录，资本开支取购建固定资产现金流出的正数。利润表费用以正数列示后扣除，归母和非控股股东损益保留原符号。
+
+## companyfacts_sample.json
+
+Original fictional fixture. The structure illustrates selected fields from [SEC Company Facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces). CIK 0, LAB accession IDs, amounts, dates and partial amendment are invented. The subset intentionally omits labels, definitions, frames and many other elements. Adjustments are instructional.
+
+虚构接口样本仅模拟部分嵌套结构。主体、金额、日期、申报编号和只修订一个字段的情节均为教学构造。保留不完整披露，用来检验系统怎样处理缺失和更正。不是商业终端返回内容。
+
+## gdp_vintages.csv
+
+BEA, US real GDP growth in 2023 Q4 over the preceding quarter at a seasonally adjusted annual rate. Source URLs on each row. Three releases only. Dates are release dates, for US end-of-day comparisons. Later annual updates intentionally excluded.
+
+美国经济分析局发布的 2023 年第四季度实际 GDP 环比折年率。逐行附公告出处，只收三次发布，按美国当地当日结束观察，未纳入后续年度修订。
+
+## fund_2024.json
+
+[易方达蓝筹精选混合型证券投资基金 2024 年年度报告](https://cdn.efunds.com.cn/owch/data/bulletin/20250331/易方达蓝筹精选混合型证券投资基金2024年年度报告.pdf)。报告期末 2024 年 12 月 31 日，送出日期 2025 年 3 月 31 日。3.1、3.2.1、7.3 及 8.3 节选。各金额为人民币元，赎回带负号。只取前十项股票公允价值，代码保留前导零。§3.2.1 为报告的过去一年行，百分数未经年化转换。
+
+Selected numeric facts from the linked 2024 annual report of 易方达蓝筹精选混合. The section keys correspond to the report. Monetary fields are in CNY, redemptions signed negative. The section 3.2.1 fields use the past-year row as published. Only the ten largest stock positions from 8.3 are included. Dates refer to the reporting period and dispatch. Research covers this historical window alone.
+
+## evidence.py, retrieval.py, parse_demo.py
+
+知识库示例来自 KO 原表、基金年度报告、GDP 公告及以下两份披露。数值按各条的 unit 字段解释，文字为自行提炼的叙述。标为 hypothesis 或 simulation 的内容只用于教学测试。Moutai 与 Starbucks 的入库日人为设为 2025-06-30，基金年报为 2025-04-01，不能推断市场首次知晓的时间。PDF 与工作簿样例是以 KO 公开数字自制的版式，知识库中不含外部全文。
+
+The public library uses the reports and releases cited above plus the following two links. Text is an original paraphrase. Units and locators travel with the record. Hypothesis and simulation rows are for testing only. The lab admits Moutai and Starbucks June 30, 2025, and the fund report April 1, 2025. These dates are sample access policies. The PDF and workbook are new layouts built from selected KO figures.
+
+- [贵州茅台 2024 年报](https://www.moutaichina.com/mtgf/attachDir/2025/04/2025040817443093022.pdf), consolidated and parent income statements, notes 40 and 41.
+- [Starbucks 10-Q, December 29, 2024](https://www.sec.gov/Archives/edgar/data/829224/000082922425000014/sbux-20241229.htm), Note 5.
+
+## annual.csv · management.csv · blocks.csv · protocol.json
+
+[美国证监会财务报表数据集 / SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) · [抽取所用镜像版本 / pinned mirror](https://huggingface.co/datasets/syncster-data/economic-data/tree/10990903244941e14a354db9882057f32968a2a7/sec/financial_statements)
+
+**财务记录。** 按 protocol.json 选择八家企业。以 2013–2025 各年第一季度的 sub、num 记录找到 104 份原始 10-K。逐份对照 EDGAR 的索引核对年末及提交日，在对应申报文件或援引的附件中交叉查找每对金额。直接链接见 annual.csv 的 index、filing。period_key 是数据集的标准日期键，period_end 是申报实际期末。日历日加一是实验约定，不能推断供应商实际入库时间。合并口径，整美元，非每股数。按 accession、period_key、四季度、USD、空 segments 与空 coreg 筛选，收入依次尝试 Revenues、RevenueFromContractWithCustomerExcludingAssessedTax、SalesRevenueNet。卡特彼勒早年取含金融业务的总收入。
+
+**Financial records.** For the eight issuers in protocol.json, the Q1 sub and num files for 2013–25 identify 104 original 10-Ks. Filing dates and actual period ends were checked against the individual EDGAR indexes. Pairs of amounts were also located in each filing or its incorporated exhibit. See the index and filing fields in annual.csv. The dataset's period_key can differ from period_end. Next-calendar-day visibility is a convention, not a vendor timestamp. Filter num by accession, period key, four quarters, USD, no segments and no co-registrant. Use the first available revenue tag in the order shown above. Earlier Caterpillar revenue includes the financial business. Amounts are consolidated whole dollars.
+
+**三个例外。** 好时 [2012](https://www.sec.gov/Archives/edgar/data/47111/000004711113000007/a2012_form10-kxdraft.htm)、[2013](https://www.sec.gov/Archives/edgar/data/47111/000004711114000006/a2013_form10-kxdraftq4.htm)、[2014](https://www.sec.gov/Archives/edgar/data/47111/000004711115000010/a2014_formx10-k.htm) 的原始合并利润表按销售净额分别减成本费用 5,533,104、5,806,404、6,032,193 千美元。结果与利息和所得税前收益核对，记为 sales_less_costs。其他 101 行用 OperatingIncomeLoss。它们的口径不保证经济意义完全相同。另标出 [KMB 2014](https://www.sec.gov/Archives/edgar/data/55785/000005578515000014/kmb_201410k.htm) 医疗业务分拆、[3M 2022](https://www.sec.gov/Archives/edgar/data/66740/000006674023000014/mmm-20221231.htm) 食品安全业务分离、[3M 2024](https://www.sec.gov/Archives/edgar/data/66740/000006674025000006/mmm-20241231.htm) Solventum 分拆。标志不穷尽所有变化。标签按各年当期列比较，不能解释为同一业务范围的内生增长。
+
+**Three exceptions.** Subtract total costs and expenses of 5,533,104, 5,806,404 and 6,032,193 thousand dollars, respectively, from Hershey net sales in the three original statements linked above. The amounts match income before interest and income taxes. These rows use sales_less_costs and the other 101 use OperatingIncomeLoss. Comparability is imperfect. Three known changes in scope are flagged above. The list is illustrative. Original current-year columns measure the change as reported, which can include changes in the perimeter.
+
+**文字。** 2013–23 财年共 88 份管理层讨论。以 management.csv 中 document 所指文档的可读文本为输入。定位 Item 7 与 7A 的正文标题，略过标题及其之后的部分。百事截在合并利润表前。卡特彼勒截在 Supplemental Consolidating Data 之前，2013、2014 从 Exhibit 13 的管理层讨论起算。UNP 2019 与 2020 手动识别拆开的标题。连续行按原顺序去链接标记、将连续空格和表格分隔符归一，保留是否为表格行。section_count.py 丢弃不足 50 个字符或不足 7 个长度至少为 2 的英文字母串的块。表格行只收项目符号开头或至少 13 个这样的词且末尾有句号、问号或叹号的行。逐块调用 cost_text.py。blocks.csv 只存有句子的块的序号和统计量，grid 为表格行。无全文。序号只在该文本视图内有意义。使用不同渲染器复提可能改变结果，未宣称逐句完美还原。
+
+**Narrative.** For FY2013–23 use the rendered document linked on each of 88 rows of management.csv. Exclude the boundary headings. Start at the body of Item 7 and stop before 7A, except that PepsiCo stops before the consolidated income statement and Caterpillar before Supplemental Consolidating Data. Its 2013–14 discussion comes from Exhibit 13. Manually locate split headings at UNP in 2019–20. Normalize links, whitespace and pipes, keeping a grid flag. section_count.py drops blocks shorter than 50 characters or with fewer than seven sequences of two or more English letters. A grid row also needs a bullet prefix or at least thirteen such words and terminal punctuation. Run cost_text.py per surviving block. blocks.csv stores ordinals and counts for nonempty units only. These ordinals are specific to one rendered view. Full documents are not distributed. A new renderer may change counts. For a local, manually delimited file run `python3 -B section_count.py section.txt`. For the numerics, check local SEC files with `python3 -B audit_numbers.py 2019q1.zip`. Use `python3 -B panel.py` to reconcile the entire distributed snapshot offline.
+
+## industry_protocol.json · factor_summary.json
+
+[使用条件 / Data Library terms](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) · [2024 年末归档 / December 2024 legacy archive](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library_202412_archive.html) · [行业 / Industries](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_10_ind_port.html) · [三因子 / Factors](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors.html)
+
+Kenneth R. French Data Library, U.S. 10 Industry Portfolios and Fama/French 3 Factors, monthly, value-weighted industry returns with distributions. The fixed FIZ archive ends in December 2024. Published outputs contain summary statistics only. The authors do not allow redistribution of the underlying data, including in software. Check the terms before using the optional archive commands for your own research. Do not publish the downloaded files, the build directory or source return series. The default SIM path simulates a separate economy. No real rows are used in its generator.
+
+使用固定版本的美国十行业市值加权组合和三因子，月份为 1985 年 1 月至 2024 年 12 月，其中 1991 年 1 月起用于主要比较。第一段月收益含分配，下载值的百分数除以 100。未分发原始序列。下载仅供读者按作者条款自行研究，请勿发布下载文件、build 目录或原始收益序列。离线 SIM 是用随机数构造的独立经济体。
+
+factor_summary.json 仅保存 408 个月回归的汇总量，每个数组依次为月截距（基点）、六阶 HAC 的截距 t 值、决定系数、市场暴露及可选的 SMB 和 HML 暴露。格式为每个行业的 market 与 three 回归。Entries are monthly alpha in bp, its six-lag HAC t-statistic without a small-sample adjustment, R², market beta and, when included, SMB and HML loadings. Independently rounded.
+
+## text_review.csv · review_prompts.csv · review_guide.md
+
+参见 [复核口径](review_guide.md)。48 条抽样句由 management.csv 对应文档的开发期段落确定。原文未随包分发。stratum 记录原文上的规则结果，判断由编写教材的 AI 先在隐藏命中类别和企业结局的情况下给出，之后再用自己的话写成练习提示与理由。提示可能使原文更易或更难分类。不应将这些标签视为独立专家结论。
+
+See the [review method](review_guide.md). Sample identifiers point to development filings in management.csv. No source sentences are distributed. Stratum refers to the original rendered unit. The authoring AI reviewed the units with strata and financial outcomes concealed, then created the paraphrased prompts and short rationales. A paraphrase can change difficulty. These labels are not independent expert judgments.
+
+## strategy_summary.json
+
+第十九章沿用上述 2024 年末 FIZ 归档。`python3 -B backtest.py --archive` 使用本地归档计算全期、固定子时期、费率情景、回归与排序的汇总值。比较的两种方法都从现金开始，月末不额外清仓。输出的 groups 是组内等权组合在全部月份的算术平均，不含任何逐月原始收益。
+ 
+Chapter 19 uses the same December 2024 FIZ archive. Run `python3 -B backtest.py --archive` with your own local copies for full-window, prespecified subperiod, fee scenario, regression and sort statistics. Both accounts start in cash. No liquidation charge at the end. The five group means summarize equal-weighted returns across the period. No source history is embedded.
+
+## allocation_protocol.json · allocation_summary.json
+
+第二十章在第十九章汇总结果已知后另立实验。相同 408 个月，四套资金权重规则，使用过去 60 个月并跳过最近一个月。固定向样本对角线收缩 35%。`python3 -B allocation.py --archive` 复算汇总。A 至 D 的观点示例纯属教学假设，与行业实证无关。
+
+Chapter 20 is a descriptive extension specified after seeing the preceding summaries. Same archive and 408 months, four rules built on a trailing 60 months with a one-month skip and 35% diagonal shrinkage. Run `python3 -B allocation.py --archive` against local archives. The four-sleeve view example is wholly fictitious.
+
+## risk_summary.json
+
+第 21 章在本地归档上用 `python3 -B risk.py --archive` 复核前述行业实验。只提供风险统计、回撤事件的峰谷与恢复月份、均值归因和整段累计效果。每边 10 个基点。区块重抽样 3,000 次，种子 21，起点均匀有放回，尾端环接。所有情景压力和第九章的两行业小表为虚构教学例子。
+
+Chapter 21 runs `python3 -B risk.py --archive` on the same archive and ten-basis-point scenario. The output includes risk summaries, dates for the maximum drawdown episode, mean and terminal attribution only. Circular blocks use 3,000 replicates with replacement, seed 21. All stress inputs and the two-industry attribution example are invented.
+
+## calls.json
+
+第二十四章用三份 2025 财年首次 10-K 中合并口径的收入与营业利润，单位为百万美元。PEP 对照 Consolidated Net Revenue and Operating Profit，CL 对照 Net sales 和 Operating Profit（GAAP），UPS 对照合并 Revenue 和 Operating Profit。来源和递交日在文件中。前一年收入来自 annual.csv 的原始年报。2026 年 12 月 24 日的编辑判断由写作时的 AI 在看到基准后给出。只作前瞻记录示范。待核验，未包含任何结果。下次核对 2027 年 3 月 31 日，若尚无文件则保留空值。
+
+Chapter 24 transcribes FY2025 consolidated amounts in millions of USD from three original 10-Ks. For PEP use Consolidated Net Revenue and Operating Profit, for CL use Net sales and GAAP Operating Profit, and for UPS use consolidated Revenue and Operating Profit. See the file for sources and filing dates. Prior revenue comes from original annual.csv filings. Editorial calls dated December 24, 2026 are the writing assistant's subjective estimates after seeing the comparator. This is a prospective recording exercise, with no outcomes included. Review on March 31, 2027. Leave unresolved rows open.
+
+## predictability_protocol.json · predictability_summary.json
+
+专题一使用第十九章同一份 FIZ 归档中的美国市场超额收益。保留月度预测误差和方差比的汇总。用自己的授权归档执行 `python3 -B predictability.py --archive`，可选 NumPy 复核见 `verify_predictability.py`。本研究在看到前几章的回测后另立问题。
+
+Topic One reuses the US market excess returns from the same FIZ vintage. Only aggregate errors and variance ratios are included. Run `python3 -B predictability.py --archive` with your authorized copies and `verify_predictability.py` with NumPy for independent checks. This question was designed after the previous backtests.
+
+## nj_summary.json
+
+专题三，Card 与 Krueger（1994）调查的分组汇总，来自[作者资料页](https://davidcard.berkeley.edu/data_sets)的 njmin.zip。原始问卷、门店数据和程序不随书分发。按原文[表 3](https://davidcard.berkeley.edu/papers/njmin-aer.pdf)定义核算，口径与公开文件的微小差异见正文。可使用本地副本执行 `python3 -B counterfactual.py --archive /path/to/njmin.zip`。金额、政策与年份均为历史案例。
+
+Topic Three. Aggregates computed from the njmin.zip survey on [David Card's data page](https://davidcard.berkeley.edu/data_sets). No raw data, questionnaires or source programs are redistributed. See [Table 3](https://davidcard.berkeley.edu/papers/njmin-aer.pdf) and the text for definitions and the small discrepancy. Recalculate from a local copy with the command above.
+
+## town_protocol.json · town_summary.json · town_sensitivity.json
+
+专题五的所有订单、资金、存量、事件与参数都是虚构的。初始设计写在 town_protocol.json。town.py 在种子 1 至 200 上运行四种情景。观察结果后另设 town_sensitivity.py，比较每个借款账户每轮卖量上限。它是探索性分析。价格规则也属于实验设计，与实际交易所规则无关。
+
+All inputs, positions and events in Topic Five are fictional. The initial design in town_protocol.json covers seeds 1–200 and four arms from town.py. The later exploration in town_sensitivity.py compares forced sale caps after inspecting the main experiment. Auction rules are teaching choices.
+
+## auto_cash.csv
+
+[比亚迪 2024 年年度报告](https://static.cninfo.com.cn/finalpage/2025-03-25/1222881496.PDF) 第七节附注 61（1）现金流量表补充资料，合并口径，金额为人民币千元。2024、2023 两列均按同次报告。保留现金调节方向，depr 包括折旧和摊销，other 合并其余调整。参照[港交所版](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032401228.pdf)同一附注。
+BYD annual report 2024, consolidated financial statement note VII.61(1), in CNY thousands. Both years use a single report. All reconciling items carry cash-flow adjustment signs. Groups are editorial. The two listings refer to the same reporting entity.
+
+## cash_dates.csv · harbor_summary.json · glossary.csv
+
+虚构的美元流水包含一次重复投递。港口案例为自设机制的理论计算和模拟。中英词典是本书的教学释义，reference 是本书内部的文件名及章节定位。
+The USD journal is fictional and contains a deliberate replay. The port summaries compare theoretical and simulated outcomes in an invented economy. The bilingual glossary uses original instructional definitions with internal page and section references.
+
+## deal_forecast.csv
+
+[Twitter 2022 年股东表决材料 DEFM14A](https://www.sec.gov/Archives/edgar/data/1418091/000119312522202163/d283119ddefm14a.htm) 纸面页码第 109 页与脚注 4、5。2022 至 2027 年均为管理层当时对独立经营的未经审计预测，金额为百万美元。`wc_cash` 已含现金流方向，`with_addback` 与 `without_addback` 分别加回与保留股份支付费用。教学复算只折现六个年度，不含终值等其他调整。
+
+[Twitter merger proxy](https://www.sec.gov/Archives/edgar/data/1418091/000119312522202163/d283119ddefm14a.htm), printed page 109, notes 4–5. Unaudited management forecasts for 2022–27 on a standalone basis, in USD millions. Working capital is signed for its cash effect. The add-back columns differ in their treatment of stock-based compensation. The exercise discounts only six explicit years and omits terminal and other adjustments.
+
+## fields_v1.csv · study_plan.csv · exercises.csv
+
+这些是教材元数据，分别来自附录 G 的模式、附录 J 的周计划和附录 O 的习题清单。章节链接相对于站点根目录。
+
+These are book metadata drawn from the Appendix G schema, the Appendix J plan and the Appendix O index. Chapter links are relative to the site root.
+
+
+## bluechips.json · bluechips_annual.json
+
+基金代码 005827，易方达蓝筹精选混合型证券投资基金。下面是发行人报告的入口。2024 二季报使用发行人文件的同花顺存档。核对报告封面基金名、期末及送出日期。季度数据取 §2 份额、§3.1 净资产与份额净值、§5.1 股票公允价值合计、§5.3.1 前十名股票。年度数据取 §7.1 资产负债表、§8.1 组合、§8.3 全部股票、§8.4.3 全年买卖成交金额。未复制报告全文。发行人没有为本练习背书。
+
+The six quarterly reports for fund 005827 give units in §2, net assets and unit NAV in §3.1, equity totals in §5.1 and the ten largest stocks in §5.3.1. The 2024 annual report provides the balance sheet in §7.1, asset mix in §8.1, the full equity schedule in §8.3 and aggregate purchases and sales in §8.4.3. The Q2 2024 issuer report is linked via an archive. This is an independent teaching exercise.
+
+| 文件 / ID | 报告期末 / As of | 送出日 / Issued | 范围 / Rows |
+|---|---|---|---:|
+| [2024Q1](https://cdn.efunds.com.cn/owch/data/bulletin/20240420/易方达蓝筹精选混合型证券投资基金2024年第1季度报告.pdf) | 2024-03-31 | 2024-04-20 | 10 |
+| [2024Q2](https://notice.10jqka.com.cn/api/pdf/519550554d30ad43.pdf) | 2024-06-30 | 2024-07-18 | 10 |
+| [2024Q3](https://cdn.efunds.com.cn/owch/data/bulletin/20241025/易方达蓝筹精选混合型证券投资基金2024年第3季度报告.pdf) | 2024-09-30 | 2024-10-25 | 10 |
+| [2024Q4](https://cdn.efunds.com.cn/owch/data/bulletin/20250121/易方达蓝筹精选混合型证券投资基金2024年第4季度报告.pdf) | 2024-12-31 | 2025-01-21 | 10 |
+| [2025Q1](https://cdn.efunds.com.cn/owch/data/bulletin/20250422/易方达蓝筹精选混合型证券投资基金2025年第1季度报告.pdf) | 2025-03-31 | 2025-04-22 | 10 |
+| [2025Q2](https://cdn.efunds.com.cn/owch/data/bulletin/20250721/易方达蓝筹精选混合型证券投资基金2025年第2季度报告.pdf) | 2025-06-30 | 2025-07-21 | 10 |
+| [FY2024](https://cdn.efunds.com.cn/owch/data/bulletin/20250331/易方达蓝筹精选混合型证券投资基金2024年年度报告.pdf) | 2024-12-31 | 2025-03-31 | 41 |
+
+`stock` 保留前导零，名称只供展示，空格和全半角经过整理。股数以股、金额以人民币元、份额以份、权重以百分数存储。份额净值保留披露的四位小数。`0.00` 为印刷值。没有出现在前十名的股票没有自动补零。半年报未收入这个小数据集。`public` 指送出日日终，`system` 指后一个自然日日终，后者仅为教学假设。年度报告会与四季报覆盖同一时点，不可相加。文件只用于历史学习，不能代表当前持仓或交易动机。
+
+Tickers preserve leading zeros. Names are display labels with normalised whitespace and punctuation. Counts are shares or fund units, values are CNY, weights are percentages, and unit NAV retains four decimals. A printed zero can be rounded. Absence from a top-ten list is unknown. The interim report is outside this fixture. The public clock is issue-date close. The system clock adds one calendar day by assumption. Annual and Q4 views overlap at the same date. The data cannot establish current holdings, trades or motives.
+
+### bluechips_notes.json
+
+人工逐份复核上述六份季报。每份只标 §4.4 中谈及本基金当季股票总仓位和行业结构调整的那一句。`sectors_named` 只列举句内明示的行业，保留顺序。`direction_given` 和 `stock_named` 限定在这一句，不能外推至整份文件。`stock_pct_gross` 单独抄自当期 §5.1 股票占总资产的印刷百分比，单位为百分数。没有复制段落原文。英文标签为教学归类。
+
+Manual annotations for one sentence per §4.4, restricted to the fund's own overall stock allocation and structural changes that quarter. Codes capture only sectors explicitly named in that sentence, in order. Direction and named-stock flags are sentence-specific. Printed percent of gross assets in equities is a separate §5.1 observation. These are teaching annotations, with no original paragraphs republished.

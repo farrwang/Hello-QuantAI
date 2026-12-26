@@ -1,0 +1,44 @@
+# 可口可乐的利润与现金为什么一起下降？
+
+历史复核 · 2025-02-21 · 2024 年报与其中的 2023 年比较列
+
+## 报表口径
+
+同一份 10-K 中，合并营业利润率从 2023 年的 24.72% 变为 2024 年的 21.23%，下降 3.49 个百分点。  [K24-profit] [K23-profit]
+
+## 从毛利到营业利润
+
+营业利润减少 1,319 百万美元。毛利增加 1,503 百万美元，但销售及管理费用和其他经营费用分别增加了 610 和 2,212 百万美元。  [K24-profit] [K23-profit] [K24-bridge] [K23-bridge]
+
+fairlife 重估费用增加了 1,407 百万美元，已计入其他经营费用，不能再扣一次。  [K24-charge] [K23-charge] [K24-bridge] [K23-bridge]
+
+## 若两年都加回重估费用
+
+若两年都加回 fairlife 重估费用，测算为 28.44% 和 27.84%，下降 0.60 个百分点。这是研究情景，未消除收购成本。  [K24-profit] [K23-profit] [K24-charge] [K23-charge]
+
+## 再看现金
+
+经营现金流从 2023 年的 11,599 变为 2024 年的 6,805，差额 -4,794，单位为百万美元。  [K24-cfo] [K23-cfo]
+
+公司提到约 60 亿美元的税务诉讼缴款，也提到汇率等影响及被投资方分红等抵消因素。  [K24-irs] [K24-offset]
+
+单笔付款与全年的净变化不能画等号。仅靠这两项也无法确定终端需求是否走弱。  [K24-cfo] [K23-cfo] [K24-irs] [K24-offset]
+
+## 仍需核实
+
+重估调整只用于观察敏感性。要判断终端需求，还需分地区核对同口径销量、价格和业务范围。若它们明显走弱，应重新评估经营压力。
+
+这里没有给出投资建议或对诉讼结果的判断。
+
+## 复核位置
+
+- K24-profit · [Item 8 / Income / Net Operating Revenues, Operating Income / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-profit · [Item 8 / Income / Net Operating Revenues, Operating Income / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-bridge · [Item 8 / Income / Gross Profit to Operating Income / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-bridge · [Item 8 / Income / Gross Profit to Operating Income / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-charge · [Item 7 / Other Operating Charges / fairlife / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-charge · [Item 7 / Other Operating Charges / fairlife / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-cfo · [Item 8 / Cash flows / Operating Activities / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-cfo · [Item 8 / Cash flows / Operating Activities / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-irs · [Item 7 / Cash Flows from Operating Activities & Note 12 / IRS Tax Litigation Deposit](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K24-offset · [Item 7 / Cash Flows from Operating Activities / offsets](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024

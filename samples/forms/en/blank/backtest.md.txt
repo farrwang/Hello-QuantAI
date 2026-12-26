@@ -1,0 +1,25 @@
+# Backtest execution and costs
+
+## 1. Purpose and vintage
+
+[Write here]
+
+## 2. Signal window and holding month
+
+[Write here]
+
+## 3. Benchmark and fill convention
+
+[Write here]
+
+## 4. Friction, capacity and financing
+
+[Write here]
+
+## 5. Key results and stress
+
+[Write here]
+
+## 6. Reviewer caveats
+
+[Write here]

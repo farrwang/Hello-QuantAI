@@ -1,0 +1,33 @@
+# Company research memo
+
+Worked example · project-assistant#layers
+
+Source　https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm
+
+## 1. Question and cutoff
+
+From filings eligible on 2025-02-21, why did KO operating income fall despite higher revenue in 2024?
+
+## 2. Conclusion for a busy reader
+
+Higher other operating charges outweighed gross profit gains. The totals alone do not establish an input-price explanation.
+
+## 3. Reproducible facts
+
+Item 8, USD millions. Gross profit +1,503, SG&A +610, other operating charges +2,212. 1,503 − 610 − 2,212 = −1,319.
+
+## 4. Management explanation and locator
+
+Item 7, Other Operating Charges. The fairlife remeasurement rose from 1,702 to 3,109 and is already included.
+
+## 5. Interpretation and contrary evidence
+
+Remeasurement helps explain the pressure. Adding it back in both years still leaves a decline from 28.44% to 27.84%.
+
+## 6. Claims to withhold
+
+This adjustment does not eliminate acquisition economics or predict next year’s gross profit.
+
+## 7. Review trigger and disconfirming evidence
+
+Revisit volume, price and mix, expenses and impairments next period. Persistent weakness after adjustment would challenge the operating thesis.

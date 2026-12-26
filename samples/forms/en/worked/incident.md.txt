@@ -1,0 +1,33 @@
+# Restricted-environment incident handoff
+
+Worked example · appendix-m#diagnosis
+
+Source　code/quantai/intake.py
+
+## 1. Approved contents
+
+Simulation only. Stage, status, synthetic example and rule version. No client or position records.
+
+## 2. Observation and impact
+
+Teaching batch MOCK-A returned CONTROL_TOTAL at quality. The batch was withheld. Date any previous result explicitly.
+
+## 3. Established and open causes
+
+Row sum differs from control. Possible missing rows, bad control or a changed upstream basis.
+
+## 4. Minimal reproduction
+
+Increment total by one in a copy of intake.fixture(), preserve both rows and call ingest. Units are US cents.
+
+## 5. Next actions under current permissions
+
+Engineering tests locally. An authorized reviewer verifies the batch rule. Return only permitted diagnostics.
+
+## 6. Recovery and stop conditions
+
+A corrected fixture should yield READY. Redelivery should yield REPLAY. Resume real publication only after source verification.
+
+## 7. Follow-up and owner
+
+Platform owner records intake, diagnosis and review times. Data owner confirms scope. Production status remains unverified.

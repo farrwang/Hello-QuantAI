@@ -1,0 +1,104 @@
+{
+  "source": "https://davidcard.berkeley.edu/data_sets",
+  "paper": "https://davidcard.berkeley.edu/papers/njmin-aer.pdf",
+  "sha256": "41a29aec6b489658b20030d044a2b20a5f5a04b871cde41df057afd6013ba587",
+  "stores": 410,
+  "permanent": 6,
+  "temporary": 4,
+  "available": {
+    "cells": {
+      "NJ": {
+        "pre": {
+          "n": 321,
+          "total": 6561.05,
+          "mean": 20.439408099688475
+        },
+        "post": {
+          "n": 319,
+          "total": 6707.75,
+          "mean": 21.02742946708464
+        },
+        "change": 0.5880213673961663
+      },
+      "PA": {
+        "pre": {
+          "n": 77,
+          "total": 1796.5,
+          "mean": 23.33116883116883
+        },
+        "post": {
+          "n": 77,
+          "total": 1629.75,
+          "mean": 21.165584415584416
+        },
+        "change": -2.1655844155844157
+      }
+    },
+    "counterfactual": 18.27382368410406,
+    "contrast": 2.753605782980582
+  },
+  "balanced": {
+    "cells": {
+      "NJ": {
+        "pre": {
+          "n": 309,
+          "total": 6313.05,
+          "mean": 20.430582524271845
+        },
+        "post": {
+          "n": 309,
+          "total": 6457.25,
+          "mean": 20.89724919093851
+        },
+        "change": 0.466666666666665
+      },
+      "PA": {
+        "pre": {
+          "n": 75,
+          "total": 1753.5,
+          "mean": 23.38
+        },
+        "post": {
+          "n": 75,
+          "total": 1582.25,
+          "mean": 21.096666666666668
+        },
+        "change": -2.2833333333333314
+      }
+    },
+    "counterfactual": 18.147249190938513,
+    "contrast": 2.7499999999999964
+  },
+  "temporary_zero": {
+    "cells": {
+      "NJ": {
+        "pre": {
+          "n": 313,
+          "total": 6386.55,
+          "mean": 20.404313099041534
+        },
+        "post": {
+          "n": 313,
+          "total": 6457.25,
+          "mean": 20.630191693290733
+        },
+        "change": 0.22587859424919898
+      },
+      "PA": {
+        "pre": {
+          "n": 75,
+          "total": 1753.5,
+          "mean": 23.38
+        },
+        "post": {
+          "n": 75,
+          "total": 1582.25,
+          "mean": 21.096666666666668
+        },
+        "change": -2.2833333333333314
+      }
+    },
+    "counterfactual": 18.120979765708203,
+    "contrast": 2.5092119275825304
+  }
+}

@@ -1,0 +1,29 @@
+# Timestamped forecast
+
+## 1. Event and resolution
+
+[Write here]
+
+## 2. Issue time and information boundary
+
+[Write here]
+
+## 3. Baseline and locator
+
+[Write here]
+
+## 4. Probability, comparator and forecaster
+
+[Write here]
+
+## 5. Reason and strongest challenge
+
+[Write here]
+
+## 6. Review timing and missingness
+
+[Write here]
+
+## 7. Status and revision history
+
+[Write here]

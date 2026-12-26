@@ -1,0 +1,29 @@
+# Financial QA acceptance case
+
+## 1. Case ID, question and user
+
+[Write here]
+
+## 2. Cutoff, revision and expected status
+
+[Write here]
+
+## 3. Evidence required together
+
+[Write here]
+
+## 4. Reference calculation, unit and tolerance
+
+[Write here]
+
+## 5. Counterexample and forbidden claim
+
+[Write here]
+
+## 6. One-change paired test
+
+[Write here]
+
+## 7. Reviewer and disagreement process
+
+[Write here]

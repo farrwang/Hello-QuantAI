@@ -1,0 +1,156 @@
+[
+  {
+    "metric_id": "assets",
+    "period_type": "instant",
+    "description": "Total Assets",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "assets",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "cash",
+    "period_type": "instant",
+    "description": "Cash and cash equivalents",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "cash",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "cfo",
+    "period_type": "duration",
+    "description": "Net Cash Provided by Operating Activities",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "operating_cash_flow",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "cost",
+    "period_type": "duration",
+    "description": "Cost of goods sold",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "cogs",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "fairlife",
+    "period_type": "duration",
+    "description": "Other operating charges / fairlife remeasurement",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "fairlife_remeasurement",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "gross_profit",
+    "period_type": "duration",
+    "description": "Gross Profit",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "gross_profit",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "nci_income",
+    "period_type": "duration",
+    "description": "Net income (loss) attributable to noncontrolling interests",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "nci_income",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "net_income",
+    "period_type": "duration",
+    "description": "Consolidated Net Income",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "net_income",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "op",
+    "period_type": "duration",
+    "description": "Operating Income",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "operating_income",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "other_charges",
+    "period_type": "duration",
+    "description": "Other operating charges",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "other_charges",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "parent_income",
+    "period_type": "duration",
+    "description": "Net Income Attributable to Shareowners of The Coca-Cola Company",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "parent_income",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "restricted_cash",
+    "period_type": "instant",
+    "description": "Restricted cash and restricted cash equivalents",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "restricted_cash",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "sales",
+    "period_type": "duration",
+    "description": "Net Operating Revenues",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "revenue",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  },
+  {
+    "metric_id": "sga",
+    "period_type": "duration",
+    "description": "Selling, general and administrative expenses",
+    "scale": 1,
+    "unit": "USD",
+    "scope": "group",
+    "mapping": "v1",
+    "input_key": "sga",
+    "policy": "Teaching collection. See data/SOURCES.md"
+  }
+]

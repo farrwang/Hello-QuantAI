@@ -1,0 +1,44 @@
+# Why did Coca-Cola's operating income and cash flow both fall?
+
+Historical review · 2025-02-21 · FY2024 filing with the 2023 comparative column
+
+## Reported figures
+
+On the same 10-K basis, consolidated operating margin moved from 24.72% in 2023 to 21.23% in 2024, a change of -3.49 percentage points.  [K24-profit] [K23-profit]
+
+## From gross profit to operating income
+
+In USD millions, operating profit changed by -1,319. Gross profit rose 1,503, SG&A rose 610 and other operating charges rose 2,212.  [K24-profit] [K23-profit] [K24-bridge] [K23-bridge]
+
+Within other charges, fairlife remeasurement expense increased by 1,407. The bridge already includes it.  [K24-charge] [K23-charge] [K24-bridge] [K23-bridge]
+
+## Symmetric adjustment scenario
+
+Adding back fairlife remeasurement in both years gives 28.44% and 27.84%, a change of -0.60 points. This scenario leaves the acquisition economics unresolved.  [K24-profit] [K23-profit] [K24-charge] [K23-charge]
+
+## Cash flow is a separate question
+
+Operating cash flow moved from 11,599 in 2023 to 6,805 in 2024, a change of -4,794, in USD millions.  [K24-cfo] [K23-cfo]
+
+Management cites a tax litigation deposit of roughly USD 6,000 million, currency effects and offsets including dividends from investees.  [K24-irs] [K24-offset]
+
+The payment differs from the full-year net change. These figures alone cannot establish whether end demand weakened.  [K24-cfo] [K23-cfo] [K24-irs] [K24-offset]
+
+## Still open
+
+The add-back is a sensitivity test. To assess end demand, check like-for-like volumes, prices and business scope by market. Weakness there would warrant revisiting operating pressure.
+
+This report makes no trade recommendation or litigation forecast.
+
+## Evidence locations
+
+- K24-profit · [Item 8 / Income / Net Operating Revenues, Operating Income / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-profit · [Item 8 / Income / Net Operating Revenues, Operating Income / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-bridge · [Item 8 / Income / Gross Profit to Operating Income / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-bridge · [Item 8 / Income / Gross Profit to Operating Income / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-charge · [Item 7 / Other Operating Charges / fairlife / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-charge · [Item 7 / Other Operating Charges / fairlife / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-cfo · [Item 8 / Cash flows / Operating Activities / FY 2024](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K23-cfo · [Item 8 / Cash flows / Operating Activities / FY 2023](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2023
+- K24-irs · [Item 7 / Cash Flows from Operating Activities & Note 12 / IRS Tax Litigation Deposit](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024
+- K24-offset · [Item 7 / Cash Flows from Operating Activities / offsets](https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm) · 2024

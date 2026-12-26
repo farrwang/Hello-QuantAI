@@ -1,0 +1,494 @@
+{
+  "one3": {
+    "protocol": "evidence-v1",
+    "entity": "KO",
+    "cutoff": "2025-02-21",
+    "coverage": "FY 2024 / 2023",
+    "language": "zh",
+    "task": "drivers",
+    "trace": [
+      {
+        "step": "plan",
+        "needs": [
+          "income24",
+          "income23",
+          "bridge24",
+          "bridge23",
+          "charge24",
+          "charge23"
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "whole question",
+        "candidates": [
+          {
+            "key": "K23-profit",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K24-profit",
+            "lexical": 2,
+            "semantic": 2,
+            "rrf": 0.03225806451612903
+          },
+          {
+            "key": "K23-bridge",
+            "lexical": null,
+            "semantic": 3,
+            "rrf": 0.015873015873015872
+          }
+        ]
+      },
+      {
+        "step": "verify",
+        "matches": {
+          "income24": "K24-profit",
+          "income23": "K23-profit",
+          "bridge23": "K23-bridge"
+        },
+        "unresolved": {
+          "bridge24": "missing",
+          "charge24": "missing",
+          "charge23": "missing"
+        }
+      },
+      {
+        "step": "stop",
+        "status": "NO_SUPPORT"
+      }
+    ],
+    "claims": [],
+    "citations": {},
+    "numbers": {},
+    "status": "NO_SUPPORT",
+    "reason": "截至该日没有找全所需证据。请检查材料范围、可用日期与原表路径。"
+  },
+  "one18": {
+    "protocol": "evidence-v1",
+    "entity": "KO",
+    "cutoff": "2025-02-21",
+    "coverage": "FY 2024 / 2023",
+    "language": "zh",
+    "task": "drivers",
+    "trace": [
+      {
+        "step": "plan",
+        "needs": [
+          "income24",
+          "income23",
+          "bridge24",
+          "bridge23",
+          "charge24",
+          "charge23"
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "whole question",
+        "candidates": [
+          {
+            "key": "K23-profit",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K24-profit",
+            "lexical": 2,
+            "semantic": 2,
+            "rrf": 0.03225806451612903
+          },
+          {
+            "key": "K23-bridge",
+            "lexical": null,
+            "semantic": 3,
+            "rrf": 0.015873015873015872
+          },
+          {
+            "key": "K23-net",
+            "lexical": 3,
+            "semantic": null,
+            "rrf": 0.015873015873015872
+          },
+          {
+            "key": "K24-bridge",
+            "lexical": null,
+            "semantic": 4,
+            "rrf": 0.015625
+          },
+          {
+            "key": "K24-net",
+            "lexical": 4,
+            "semantic": null,
+            "rrf": 0.015625
+          }
+        ]
+      },
+      {
+        "step": "verify",
+        "matches": {
+          "income24": "K24-profit",
+          "income23": "K23-profit",
+          "bridge24": "K24-bridge",
+          "bridge23": "K23-bridge"
+        },
+        "unresolved": {
+          "charge24": "missing",
+          "charge23": "missing"
+        }
+      },
+      {
+        "step": "stop",
+        "status": "NO_SUPPORT"
+      }
+    ],
+    "claims": [],
+    "citations": {},
+    "numbers": {},
+    "status": "NO_SUPPORT",
+    "reason": "截至该日没有找全所需证据。请检查材料范围、可用日期与原表路径。"
+  },
+  "plan3": {
+    "protocol": "evidence-v1",
+    "entity": "KO",
+    "cutoff": "2025-02-21",
+    "coverage": "FY 2024 / 2023",
+    "language": "zh",
+    "task": "drivers",
+    "trace": [
+      {
+        "step": "plan",
+        "needs": [
+          "income24",
+          "income23",
+          "bridge24",
+          "bridge23",
+          "charge24",
+          "charge23"
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "income24",
+        "candidates": [
+          {
+            "key": "K24-profit",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K24-bridge",
+            "lexical": 4,
+            "semantic": 2,
+            "rrf": 0.031754032258064516
+          },
+          {
+            "key": "K24-net",
+            "lexical": 2,
+            "semantic": null,
+            "rrf": 0.016129032258064516
+          }
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "income23",
+        "candidates": [
+          {
+            "key": "K23-profit",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K23-bridge",
+            "lexical": 4,
+            "semantic": 2,
+            "rrf": 0.031754032258064516
+          },
+          {
+            "key": "K23-net",
+            "lexical": 2,
+            "semantic": null,
+            "rrf": 0.016129032258064516
+          }
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "bridge24",
+        "candidates": [
+          {
+            "key": "K24-bridge",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K24-charge",
+            "lexical": 2,
+            "semantic": 2,
+            "rrf": 0.03225806451612903
+          },
+          {
+            "key": "K24-profit",
+            "lexical": 3,
+            "semantic": null,
+            "rrf": 0.015873015873015872
+          }
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "bridge23",
+        "candidates": [
+          {
+            "key": "K23-bridge",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K23-charge",
+            "lexical": 2,
+            "semantic": 2,
+            "rrf": 0.03225806451612903
+          },
+          {
+            "key": "K23-profit",
+            "lexical": 3,
+            "semantic": null,
+            "rrf": 0.015873015873015872
+          }
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "charge24",
+        "candidates": [
+          {
+            "key": "K24-charge",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K24-bridge",
+            "lexical": 2,
+            "semantic": null,
+            "rrf": 0.016129032258064516
+          }
+        ]
+      },
+      {
+        "step": "retrieve",
+        "leg": "charge23",
+        "candidates": [
+          {
+            "key": "K23-charge",
+            "lexical": 1,
+            "semantic": 1,
+            "rrf": 0.03278688524590164
+          },
+          {
+            "key": "K23-bridge",
+            "lexical": 2,
+            "semantic": null,
+            "rrf": 0.016129032258064516
+          }
+        ]
+      },
+      {
+        "step": "verify",
+        "matches": {
+          "income24": "K24-profit",
+          "income23": "K23-profit",
+          "bridge24": "K24-bridge",
+          "bridge23": "K23-bridge",
+          "charge24": "K24-charge",
+          "charge23": "K23-charge"
+        },
+        "unresolved": {}
+      },
+      {
+        "step": "calculate",
+        "tool": "drivers",
+        "outputs": [
+          "m23",
+          "m24",
+          "pp",
+          "op_diff",
+          "gross_profit",
+          "sga",
+          "other_charges",
+          "remeasurement"
+        ]
+      },
+      {
+        "step": "stop",
+        "status": "ANSWER"
+      }
+    ],
+    "claims": [
+      {
+        "kind": "calculation",
+        "text": "同一份 10-K 中，合并营业利润率从 2023 年的 24.72% 变为 2024 年的 21.23%，下降 3.49 个百分点。",
+        "refs": [
+          "K24-profit",
+          "K23-profit"
+        ]
+      },
+      {
+        "kind": "calculation",
+        "text": "营业利润减少 1,319 百万美元。毛利增加 1,503 百万美元，但销售及管理费用和其他经营费用分别增加了 610 和 2,212 百万美元。",
+        "refs": [
+          "K24-profit",
+          "K23-profit",
+          "K24-bridge",
+          "K23-bridge"
+        ]
+      },
+      {
+        "kind": "boundary",
+        "text": "fairlife 重估费用增加了 1,407 百万美元，已计入其他经营费用，不能再扣一次。",
+        "refs": [
+          "K24-charge",
+          "K23-charge",
+          "K24-bridge",
+          "K23-bridge"
+        ]
+      }
+    ],
+    "citations": {
+      "K24-profit": {
+        "key": "K24-profit",
+        "entity": "KO",
+        "period": "2024",
+        "available": "2025-02-21",
+        "scope": "group",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+        "locator": "Item 8 / Income / Net Operating Revenues, Operating Income / FY 2024",
+        "zh": "营业收入净额与营业利润",
+        "en": "Net revenue and operating profit for margin",
+        "unit": "USD million",
+        "numbers": {
+          "sales": "47061",
+          "op": "9992"
+        },
+        "kind": "reported",
+        "collection": "open",
+        "revision_set": ""
+      },
+      "K23-profit": {
+        "key": "K23-profit",
+        "entity": "KO",
+        "period": "2023",
+        "available": "2025-02-21",
+        "scope": "group",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+        "locator": "Item 8 / Income / Net Operating Revenues, Operating Income / FY 2023",
+        "zh": "营业收入净额与营业利润",
+        "en": "Net revenue and operating profit for margin",
+        "unit": "USD million",
+        "numbers": {
+          "sales": "45754",
+          "op": "11311"
+        },
+        "kind": "reported",
+        "collection": "open",
+        "revision_set": ""
+      },
+      "K24-bridge": {
+        "key": "K24-bridge",
+        "entity": "KO",
+        "period": "2024",
+        "available": "2025-02-21",
+        "scope": "group",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+        "locator": "Item 8 / Income / Gross Profit to Operating Income / FY 2024",
+        "zh": "毛利、销售及管理费用、其他经营费用",
+        "en": "Gross profit, SG&A and other operating charges",
+        "unit": "USD million",
+        "numbers": {
+          "gross_profit": "28737",
+          "sga": "14582",
+          "other_charges": "4163"
+        },
+        "kind": "reported",
+        "collection": "open",
+        "revision_set": ""
+      },
+      "K23-bridge": {
+        "key": "K23-bridge",
+        "entity": "KO",
+        "period": "2023",
+        "available": "2025-02-21",
+        "scope": "group",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+        "locator": "Item 8 / Income / Gross Profit to Operating Income / FY 2023",
+        "zh": "毛利、销售及管理费用、其他经营费用",
+        "en": "Gross profit, SG&A and other operating charges",
+        "unit": "USD million",
+        "numbers": {
+          "gross_profit": "27234",
+          "sga": "13972",
+          "other_charges": "1951"
+        },
+        "kind": "reported",
+        "collection": "open",
+        "revision_set": ""
+      },
+      "K24-charge": {
+        "key": "K24-charge",
+        "entity": "KO",
+        "period": "2024",
+        "available": "2025-02-21",
+        "scope": "group",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+        "locator": "Item 7 / Other Operating Charges / fairlife / FY 2024",
+        "zh": "收购 fairlife 或有对价负债公允价值重估费用",
+        "en": "fairlife acquisition contingent consideration remeasurement expense",
+        "unit": "USD million",
+        "numbers": {
+          "fairlife": "3109"
+        },
+        "kind": "reported",
+        "collection": "open",
+        "revision_set": ""
+      },
+      "K23-charge": {
+        "key": "K23-charge",
+        "entity": "KO",
+        "period": "2023",
+        "available": "2025-02-21",
+        "scope": "group",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+        "locator": "Item 7 / Other Operating Charges / fairlife / FY 2023",
+        "zh": "收购 fairlife 或有对价负债公允价值重估费用",
+        "en": "fairlife acquisition contingent consideration remeasurement expense",
+        "unit": "USD million",
+        "numbers": {
+          "fairlife": "1702"
+        },
+        "kind": "reported",
+        "collection": "open",
+        "revision_set": ""
+      }
+    },
+    "numbers": {
+      "m23": "24.72133583948944354591948245",
+      "m24": "21.23201801916661354412358428",
+      "pp": "-3.48931782032283000179589817",
+      "op_diff": "-1319",
+      "gross_profit": "1503",
+      "sga": "610",
+      "other_charges": "2212",
+      "remeasurement": "1407"
+    },
+    "status": "ANSWER"
+  }
+}

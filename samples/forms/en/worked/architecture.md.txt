@@ -1,0 +1,33 @@
+# Architecture decision record
+
+Worked example · appendix-m#record
+
+Source　code/release_lab.py
+
+## 1. Trigger and affected reader
+
+After a LAB revenue correction, the analyst’s calculation differs from the assistant’s.
+
+## 2. Constraints and invariant
+
+When a correction is known, never serve an old release as latest. Recheck present access on historical replay.
+
+## 3. Alternatives considered
+
+Read the two stores independently or pin both through a verified manifest over immutable versions.
+
+## 4. Decision and trade-off
+
+Choose a manifest with distinct required and active. Latest reads return PENDING during preparation.
+
+## 5. Failure drills
+
+Simulate stale evidence, wrong amounts, both copies stale, interruption, mid-request publication and revocation.
+
+## 6. Release and fallback
+
+The demo runs in memory only. A deployment would begin with shadow checks. On interruption retain committed state and suspend latest reads.
+
+## 7. Owner and revisit trigger
+
+Data and retrieval owners jointly accept. Revisit partitioned publication and explicit history if waiting exceeds service targets.

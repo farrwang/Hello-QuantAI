@@ -1,0 +1,29 @@
+# Model validation note
+
+Worked example · project-lab#scores
+
+Source　code/project3.py
+
+## 1. Run identity and reproduction
+
+cost-test-v1. From code run python3 -B project3.py --reserved. Inspect the change list first.
+
+## 2. Scoring population and exclusions
+
+2022 and 2023 inputs, eight firms per year. Ten strict increases out of sixteen outcomes. Scope limited to these cases.
+
+## 3. All results on a common metric
+
+Pooled Brier. Frequency 0.261679, financial 0.284991, augmented 0.294803. Lower is better.
+
+## 4. Primary comparison and strongest rival
+
+Augmented minus financial +0.009812. Five of sixteen rows improve. The frequency benchmark has the lowest pooled loss.
+
+## 5. Adverse evidence and sensitivity
+
+Both years have positive differences. Dropping one scored firm at a time without refitting gives about +0.007160 to +0.011705.
+
+## 6. Decision, boundary and trigger
+
+This batch does not support adding this text feature. Address passage comparability and evaluate on new years. Stock returns were not tested.

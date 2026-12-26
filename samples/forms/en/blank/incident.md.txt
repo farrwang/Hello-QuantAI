@@ -1,0 +1,29 @@
+# Restricted-environment incident handoff
+
+## 1. Approved contents
+
+[Write here]
+
+## 2. Observation and impact
+
+[Write here]
+
+## 3. Established and open causes
+
+[Write here]
+
+## 4. Minimal reproduction
+
+[Write here]
+
+## 5. Next actions under current permissions
+
+[Write here]
+
+## 6. Recovery and stop conditions
+
+[Write here]
+
+## 7. Follow-up and owner
+
+[Write here]

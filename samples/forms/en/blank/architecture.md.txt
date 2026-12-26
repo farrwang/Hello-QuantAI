@@ -1,0 +1,29 @@
+# Architecture decision record
+
+## 1. Trigger and affected reader
+
+[Write here]
+
+## 2. Constraints and invariant
+
+[Write here]
+
+## 3. Alternatives considered
+
+[Write here]
+
+## 4. Decision and trade-off
+
+[Write here]
+
+## 5. Failure drills
+
+[Write here]
+
+## 6. Release and fallback
+
+[Write here]
+
+## 7. Owner and revisit trigger
+
+[Write here]

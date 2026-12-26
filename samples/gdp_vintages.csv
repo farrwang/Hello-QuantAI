@@ -1,0 +1,4 @@
+series,observation,release,annualized_pct,estimate,source
+US_real_GDP_qoq_saar,2023Q4,2024-01-25,3.3,advance,https://www.bea.gov/news/blog/2024-01-25/gross-domestic-product-fourth-quarter-and-year-2023
+US_real_GDP_qoq_saar,2023Q4,2024-02-28,3.2,second,https://www.bea.gov/news/2024/gross-domestic-product-fourth-quarter-and-year-2023-second-estimate
+US_real_GDP_qoq_saar,2023Q4,2024-03-28,3.4,third,https://www.bea.gov/news/2024/gross-domestic-product-fourth-quarter-and-year-2023-third-estimate-gdp-industry-and

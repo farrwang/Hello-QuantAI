@@ -1,0 +1,33 @@
+# Timestamped forecast
+
+Worked example · committee#calls
+
+Source　code/data/calls.json
+
+## 1. Event and resolution
+
+PEP-2026. Compare operating margins in the original FY2026 and FY2025 10-Ks. Strict improvement scores 1, flat or down scores 0.
+
+## 2. Issue time and information boundary
+
+2026-12-24 12:13:34 UTC. Book record. The forecaster saw the comparator and may know information beyond the filing.
+
+## 3. Baseline and locator
+
+PepsiCo FY2025 filing. Operating profit 11,498 and revenue 93,925, USD millions. See the PEP entry in calls.json for the URL.
+
+## 4. Probability, comparator and forecaster
+
+The book’s AI editorial judgment was 0.58. Financial model about 0.500551. No independent human competitor or blinding.
+
+## 5. Reason and strongest challenge
+
+The prior Rockstar impairment lowered the base. Volume and input costs may offset this effect.
+
+## 6. Review timing and missingness
+
+Planned review 2027-03-31. Score no earlier than the day after filing. Keep missing or ambiguous evidence pending.
+
+## 7. Status and revision history
+
+Unresolved at issuance. Preserve the original forecast. Revisions reference the superseded ID and must never overwrite history with the outcome.

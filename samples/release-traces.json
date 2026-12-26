@@ -1,0 +1,324 @@
+[
+  {
+    "case": "lag",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1200000,
+      "sales_source": "LAB-24"
+    },
+    "required": 2,
+    "active": 1,
+    "during": "PENDING",
+    "decision": "EVIDENCE_MISMATCH",
+    "pinned": null,
+    "result": {
+      "status": "PENDING"
+    },
+    "outbox": [
+      1
+    ]
+  },
+  {
+    "case": "normal",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "required": 2,
+    "active": 2,
+    "during": "PENDING",
+    "decision": "COMMITTED",
+    "pinned": 2,
+    "result": {
+      "status": "OK",
+      "n": 2,
+      "as_of": "2025-03-14",
+      "fraction": "0.4201680672268907563025210084",
+      "sources": [
+        "LAB-24",
+        "LAB-24-A"
+      ]
+    },
+    "outbox": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "value",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1200000,
+      "sales_source": "LAB-24-A"
+    },
+    "required": 2,
+    "active": 1,
+    "during": "PENDING",
+    "decision": "EVIDENCE_MISMATCH",
+    "pinned": null,
+    "result": {
+      "status": "PENDING"
+    },
+    "outbox": [
+      1
+    ]
+  },
+  {
+    "case": "stale",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1200000,
+      "sales_source": "LAB-24"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1200000,
+      "sales_source": "LAB-24"
+    },
+    "required": 2,
+    "active": 1,
+    "during": "PENDING",
+    "decision": "FACT_MISMATCH",
+    "pinned": null,
+    "result": {
+      "status": "PENDING"
+    },
+    "outbox": [
+      1
+    ]
+  },
+  {
+    "case": "interrupt",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "required": 2,
+    "active": 1,
+    "during": "PENDING",
+    "decision": "ROLLED_BACK",
+    "pinned": null,
+    "result": {
+      "status": "PENDING"
+    },
+    "outbox": [
+      1
+    ]
+  },
+  {
+    "case": "race",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "required": 2,
+    "active": 2,
+    "during": "PENDING",
+    "decision": "COMMITTED",
+    "pinned": 1,
+    "result": {
+      "status": "RESTART"
+    },
+    "outbox": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "revoked",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "required": 2,
+    "active": 2,
+    "during": "PENDING",
+    "decision": "COMMITTED",
+    "pinned": 2,
+    "result": {
+      "status": "DENIED"
+    },
+    "outbox": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "history",
+    "expected": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "facts": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "evidence": {
+      "period": 2024,
+      "basis": "USD-group-v1",
+      "op": 500000,
+      "op_source": "LAB-24",
+      "sales": 1190000,
+      "sales_source": "LAB-24-A"
+    },
+    "required": 2,
+    "active": 2,
+    "during": "PENDING",
+    "decision": "COMMITTED",
+    "pinned": 1,
+    "result": {
+      "status": "HISTORY",
+      "n": 1,
+      "as_of": "2025-02-21",
+      "fraction": "0.4166666666666666666666666667",
+      "sources": [
+        "LAB-24",
+        "LAB-24"
+      ]
+    },
+    "outbox": [
+      1,
+      2
+    ]
+  }
+]

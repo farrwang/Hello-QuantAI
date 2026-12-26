@@ -1,0 +1,24 @@
+# Does text lower probability errors?
+
+Reserved · 0bac69ae7532 · Historical replay
+
+Forecast each June 30 after the input FY. The event is a strict improvement in the next original 10-K operating margin. Refit each year on resolved labels.
+
+| Input FY | Cases | Events | Rate | Finance | With text | Difference |
+|---|---:|---:|---:|---:|---:|---:|
+| 2022 | 8 | 3 | 0.243827 | 0.266057 | 0.280059 | +0.014003 |
+| 2023 | 8 | 7 | 0.279531 | 0.303925 | 0.309546 | +0.005620 |
+| All | 16 | 10 | 0.261679 | 0.284991 | 0.294803 | +0.009812 |
+
+Difference is mean Brier with text minus finance-only. Negative favors text.
+Text lowered loss in 5 of 16 cases.
+
+- Omit one scoring vintage · +0.005620 … +0.014003
+- Omit one issuer from scoring · +0.007160 … +0.011705
+- Refit without Hershey · n=14 · +0.016102
+- Refit without grid rows · n=16 · +0.012812
+- Refit without rows touching flagged events, ex post · n=14 · +0.008725
+
+These ranges are sensitivity checks. Firms share shocks, windows overlap and selection is retrospective. The study cannot establish broad effects, causality or tradability.
+
+Inspect scores.csv for paired differences. Match the unscored forecasts.csv to training times, sample IDs and coefficients in folds.json.

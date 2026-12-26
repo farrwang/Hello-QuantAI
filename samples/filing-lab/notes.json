@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2024Q1",
+    "section": "§4.4",
+    "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20240420/易方达蓝筹精选混合型证券投资基金2024年第1季度报告.pdf",
+    "equity_status": "broadly_stable",
+    "sectors_named": [
+      "consumer",
+      "health"
+    ],
+    "direction_given": false,
+    "stock_named": false,
+    "stock_pct_gross": "94.08"
+  },
+  {
+    "id": "2024Q2",
+    "section": "§4.4",
+    "url": "https://notice.10jqka.com.cn/api/pdf/519550554d30ad43.pdf",
+    "equity_status": "broadly_stable",
+    "sectors_named": [
+      "consumer",
+      "health"
+    ],
+    "direction_given": false,
+    "stock_named": false,
+    "stock_pct_gross": "93.50"
+  },
+  {
+    "id": "2024Q3",
+    "section": "§4.4",
+    "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20241025/易方达蓝筹精选混合型证券投资基金2024年第3季度报告.pdf",
+    "equity_status": "broadly_stable",
+    "sectors_named": [
+      "tech",
+      "consumer"
+    ],
+    "direction_given": false,
+    "stock_named": false,
+    "stock_pct_gross": "94.42"
+  },
+  {
+    "id": "2024Q4",
+    "section": "§4.4",
+    "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250121/易方达蓝筹精选混合型证券投资基金2024年第4季度报告.pdf",
+    "equity_status": "broadly_stable",
+    "sectors_named": [
+      "tech",
+      "cyclical"
+    ],
+    "direction_given": false,
+    "stock_named": false,
+    "stock_pct_gross": "94.07"
+  },
+  {
+    "id": "2025Q1",
+    "section": "§4.4",
+    "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250422/易方达蓝筹精选混合型证券投资基金2025年第1季度报告.pdf",
+    "equity_status": "broadly_stable",
+    "sectors_named": [
+      "consumer",
+      "tech"
+    ],
+    "direction_given": false,
+    "stock_named": false,
+    "stock_pct_gross": "94.14"
+  },
+  {
+    "id": "2025Q2",
+    "section": "§4.4",
+    "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20250721/易方达蓝筹精选混合型证券投资基金2025年第2季度报告.pdf",
+    "equity_status": "broadly_stable",
+    "sectors_named": [
+      "consumer",
+      "tech"
+    ],
+    "direction_given": false,
+    "stock_named": false,
+    "stock_pct_gross": "92.63"
+  }
+]

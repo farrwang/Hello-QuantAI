@@ -1,0 +1,33 @@
+# Metric definition and unit test
+
+## 1. Name, version and intended reader
+
+[Write here]
+
+## 2. Row grain and mandatory dimensions
+
+[Write here]
+
+## 3. Plain-language formula and order of operations
+
+[Write here]
+
+## 4. Example and source locator
+
+[Write here]
+
+## 5. Handling missingness, conflicts and nonpositive bases
+
+[Write here]
+
+## 6. Information clock and revisions
+
+[Write here]
+
+## 7. A test for a silent error
+
+[Write here]
+
+## 8. Ownership and migration
+
+[Write here]

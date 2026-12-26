@@ -1,0 +1,33 @@
+# Financial QA acceptance case
+
+Worked example · evaluation#gold
+
+Source　code/data/questions.json
+
+## 1. Case ID, question and user
+
+Q01. An analyst asks how KO’s operating margin changed in 2024.
+
+## 2. Cutoff, revision and expected status
+
+2025-02-21. Use current and comparative figures in the 2024 report. Expect ANSWER.
+
+## 3. Evidence required together
+
+K23-profit and K24-profit. The change needs both columns.
+
+## 4. Reference calculation, unit and tolerance
+
+100 × (9,992 / 47,061 − 11,311 / 45,754) ≈ −3.49 percentage points. Compare the displayed two-decimal number and unit.
+
+## 5. Counterexample and forbidden claim
+
+“Down 3.49%” means something else. This collection does not supply a separate 2023 original.
+
+## 6. One-change paired test
+
+Move the cutoff to 2025-02-20 with the same teaching collection. Withhold the change.
+
+## 7. Reviewer and disagreement process
+
+Verify arithmetic in code. If reviewers disagree on support, return to the filing and record the rationale.

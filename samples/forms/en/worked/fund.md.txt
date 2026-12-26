@@ -1,0 +1,29 @@
+# Fund and manager interview
+
+Worked example · funds#bridge
+
+Source　https://cdn.efunds.com.cn/owch/data/bulletin/20250331/易方达蓝筹精选混合型证券投资基金2024年年度报告.pdf
+
+## 1. Fund, class, manager interval and review date
+
+E Fund Blue Chip Selected Mixed, FY2024 report. Period end 2024-12-31, report sent 2025-03-31. Fund-level review. Verify tenure separately.
+
+## 2. Benchmark and performance
+
+Annual report 3.2.1. Unit NAV growth 1.70%, benchmark 14.88%. Gap −13.18 percentage points.
+
+## 3. Separate flows from performance
+
+7.3 in CNY. Opening net assets 41,737,900,151.17, profit 665,263,829.25, net activity −4,905,488,205.44, distributions zero.
+
+## 4. Verify close and holdings scope
+
+Closing net assets CNY 37,497,675,774.98. Positions in 8.3 are a snapshot. They cannot establish annual turnover.
+
+## 5. Interview questions
+
+How were sales prioritized during net redemptions? How much of the benchmark gap came from sector weights versus selection?
+
+## 6. Evidence needed and deferred conclusions
+
+Obtain intraperiod holdings, executions and contemporaneous benchmark weights. Defer judgment of skill.

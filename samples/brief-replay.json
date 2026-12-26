@@ -1,0 +1,2162 @@
+[
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_FACT",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_FACT",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4201680672268907563025210084",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1190000,
+        "source_id": "LAB-24-A",
+        "available_on": "2025-03-11",
+        "recorded_on": "2025-03-14"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4201680672268907563025210084",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1190000,
+        "source_id": "LAB-24-A",
+        "available_on": "2025-03-11",
+        "recorded_on": "2025-03-14"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=LAB&mode=latest&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4201680672268907563025210084",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1190000,
+        "source_id": "LAB-24-A",
+        "available_on": "2025-03-11",
+        "recorded_on": "2025-03-14"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=LAB&mode=first&year=2024",
+    "request": {
+      "issuer": "LAB",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.4166666666666666666666666667",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 500000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1200000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=LAB&mode=latest&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-24",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=LAB&mode=first&year=2023",
+    "request": {
+      "issuer": "LAB",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.3636363636363636363636363636",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 400000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 1100000,
+        "source_id": "LAB-23",
+        "available_on": "2024-02-16",
+        "recorded_on": "2024-02-16"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_FACT",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_FACT",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=KO&mode=latest&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=KO&mode=first&year=2024",
+    "request": {
+      "issuer": "KO",
+      "year": 2024,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2123201801916661354412358428",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 9992000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 47061000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_FACT",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_FACT",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-20&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-20&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-20",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-02-21&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-02-21&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-02-21",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-10&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-10&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-10",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-11&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-11&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-11",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=KO&mode=latest&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "latest",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "OK",
+    "fraction": "0.2472133583948944354591948245",
+    "evidence": [
+      {
+        "metric_id": "op",
+        "amount": 11311000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      },
+      {
+        "metric_id": "sales",
+        "amount": 45754000000,
+        "source_id": "0000021344-25-000011",
+        "available_on": "2025-02-21",
+        "recorded_on": "2025-02-21"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "url": "/v1/brief?clock=system&cutoff=2025-03-14&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "system"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  },
+  {
+    "url": "/v1/brief?clock=public&cutoff=2025-03-14&issuer=KO&mode=first&year=2023",
+    "request": {
+      "issuer": "KO",
+      "year": 2023,
+      "cutoff": "2025-03-14",
+      "mode": "first",
+      "clock": "public"
+    },
+    "http": 200,
+    "status": "NO_ELIGIBLE_ORIGINAL",
+    "fraction": null,
+    "evidence": [],
+    "missing": [
+      "sales",
+      "op"
+    ]
+  }
+]

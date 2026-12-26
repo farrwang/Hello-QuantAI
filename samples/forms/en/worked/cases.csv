@@ -1,0 +1,2 @@
+﻿case_id,issuer,year,cutoff,mode,clock,http,status,op_source,sales_source,expected_fraction,absolute_tolerance,next_test
+LAB-CLOCK-01,LAB,2024,2025-03-11,latest,system,200,OK,LAB-24,LAB-24,0.4166666666666667,0.000000000001,Set public. Sales source should become LAB-24-A.

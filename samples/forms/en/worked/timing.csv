@@ -1,0 +1,2 @@
+﻿case_id,workflow,issue_class,horizon_min,resolved,diagnosis_min,open_min_capped,staff_min,handoffs,reopens,notes
+D,assisted,"Synthetic, unclassified",120,1,40,40,,,,Blank fields were not measured. Keep them missing.

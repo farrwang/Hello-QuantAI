@@ -1,0 +1,74 @@
+{
+  "basis": "FY2012-2024 original 10-K current-year consolidated revenue and operating income at original face statement precision. Use 10-K date + 1 day for the lab. Preserve original measurement units or normalize both to USD millions. Fiscal year label and original filing control comparisons. Flag changes of perimeter or accounting.",
+  "comparison": "Expanding annual windows, all companies in each forecast year together. All models use the identical complete-case rows with valid text. Baseline training event frequency. Ridge logistic using current operating margin and year-over-year revenue growth. Augment only with pressure_v1. Refit each year including earlier holdout outcomes only after available. Population z-scores fit on training rows only, constant columns use centered zeros. Minimize SUM of log losses + 0.5 * sum of squared slopes (intercept unpenalized), penalty 1 fixed. If all training labels equal, forecast prevalence in all systems. No tuning on reserved years.",
+  "integrity": "Disclose parsing or source differences and any accidental viewing. Original real evidence and simulations must be clearly distinct. This is a local specification, not public preregistration or prospective research.",
+  "origin": "June 30 of calendar year t+1 (inclusive). Only predictors and training labels visible by this origin. Later-filed results may be scored when observed. At least 3 prior resolved origin years before comparison.",
+  "primary": "Mean of individual test Brier differences (finance + text minus finance), including all eligible reserved rows. Negative favors text. Show both years individually and pooled, class rates, uncertainty, coverage and failures. No claim of tradability, independence or a universe estimate. Sensitivity exclusions and other models are descriptive.",
+  "revision": "cost-test-v1",
+  "selection": "Purposive December or nearby US nonfinancial filers known today. Four consumer names, two manufacturers and two transport companies. Coca-Cola is excluded. No replacements for weak results or missing rows. Historical selection and restatements may bias results.",
+  "sets": {
+    "development": [
+      2013,
+      2021
+    ],
+    "history_start": 2012,
+    "last_outcome": 2024,
+    "reserved": [
+      2022,
+      2023
+    ]
+  },
+  "signal": "One scalar. Share of sentence units in Item 7 management discussion matching pressure_v1 in code/cost_text.py. No corporate outcome labels, no model. Require the section or mark missing. Report construction/extraction exceptions separately. Additional observed-company example statements in examples are for reading only.",
+  "target": "For company at fiscal year t forecast 1 if fiscal t+1 original 10-K operating margin strictly exceeds t, else 0. If a denominator is nonpositive or a row is missing skip. Use within-issuer adjacent years, no imputed missing outcomes.",
+  "type": "retrospective teaching design, chosen before computing panel scores",
+  "universe": [
+    {
+      "cik": 77476,
+      "code": "PEP",
+      "industry": "packaged food and beverages",
+      "name": "PepsiCo"
+    },
+    {
+      "cik": 21665,
+      "code": "CL",
+      "industry": "household and personal care",
+      "name": "Colgate-Palmolive"
+    },
+    {
+      "cik": 55785,
+      "code": "KMB",
+      "industry": "paper and hygiene products",
+      "name": "Kimberly-Clark"
+    },
+    {
+      "cik": 47111,
+      "code": "HSY",
+      "industry": "confectionery",
+      "name": "Hershey"
+    },
+    {
+      "cik": 18230,
+      "code": "CAT",
+      "industry": "machinery",
+      "name": "Caterpillar"
+    },
+    {
+      "cik": 66740,
+      "code": "MMM",
+      "industry": "diversified manufacturing",
+      "name": "3M"
+    },
+    {
+      "cik": 100885,
+      "code": "UNP",
+      "industry": "rail freight",
+      "name": "Union Pacific"
+    },
+    {
+      "cik": 1090727,
+      "code": "UPS",
+      "industry": "parcel services",
+      "name": "United Parcel Service"
+    }
+  ]
+}

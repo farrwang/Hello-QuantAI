@@ -1,0 +1,29 @@
+# Backtest execution and costs
+
+Worked example · backtest#results
+
+Source　code/data/industry_protocol.json
+
+## 1. Purpose and vintage
+
+industry-v1. Kenneth French December 2024 FIZ archive. Educational simulation on ten value-weighted industry portfolios including distributions.
+
+## 2. Signal window and holding month
+
+Hold in t. Compound t−13 through t−2 inclusive for twelve months. Skip t−1. Break ties by label.
+
+## 3. Benchmark and fill convention
+
+Top three equal versus all ten equal. Rebalance drifted positions at month start. Begin in cash. No final liquidation.
+
+## 4. Friction, capacity and financing
+
+Charge 10 bp on both buys and sells. Target weights refer to post-cost wealth. No order-book depth for realistic capacity.
+
+## 5. Key results and stress
+
+1991–2024. The CAGR gap is about +2.17 percentage points at 10 bp and +0.08 at 50 bp.
+
+## 6. Reviewer caveats
+
+Monthly data may be revised. Industry composites cannot be ordered directly. Keep this exercise separate from margin forecasts.

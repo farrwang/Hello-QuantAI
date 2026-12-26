@@ -1,0 +1,124 @@
+﻿relation,kind,field,storage,required,primary_position,references,unit,meaning_zh,meaning_en,grain_zh,grain_en,exercise
+entity,table,entity_id,TEXT,yes,1,,ID,主体内部稳定标识，不从简称临时拼出,"Stable entity ID, independent of display name",一个企业、基金或管理人,"One firm, fund or manager",4
+entity,table,name,TEXT,yes,,,text,主体展示名称，可能重名或改名,"Entity display name, subject to collisions and changes",一个企业、基金或管理人,"One firm, fund or manager",4
+entity,table,kind,TEXT,yes,,,code,主体类别，企业、基金或管理人,"Entity type, company, fund or manager",一个企业、基金或管理人,"One firm, fund or manager",4
+entity,table,origin,TEXT,yes,,,code,disclosed 为披露摘录，simulation 为虚构,"Disclosed excerpt or simulation, as labeled",一个企业、基金或管理人,"One firm, fund or manager",4
+instrument,table,instrument_id,TEXT,yes,1,,ID,证券或合约键，多条挂牌可共用,Instrument key shared by multiple listings,一项有独立经济权利的证券或基金份额类别,One security or fund share class with distinct rights,4
+instrument,table,issuer_id,TEXT,yes,,entity.entity_id,ID,承担发行责任或发布披露的主体,Entity issuing the instrument or document,一项有独立经济权利的证券或基金份额类别,One security or fund share class with distinct rights,4
+instrument,table,kind,TEXT,yes,,,code,证券类别，普通股、债券或基金份额,"Instrument type, common stock, bond or fund unit",一项有独立经济权利的证券或基金份额类别,One security or fund share class with distinct rights,4
+instrument,table,class_name,TEXT,yes,,,text,区分同一发行人的股类或合约,Class or contract within one issuer,一项有独立经济权利的证券或基金份额类别,One security or fund share class with distinct rights,4
+listing,table,listing_id,TEXT,yes,1,,ID,交易场所与报价币种范围内的挂牌键,Listing key at a venue in a quote currency,一项证券在一个市场以一种币种的挂牌,An instrument listed in a venue and quote currency,4
+listing,table,instrument_id,TEXT,yes,,instrument.instrument_id,ID,证券或合约键，多条挂牌可共用,Instrument key shared by multiple listings,一项证券在一个市场以一种币种的挂牌,An instrument listed in a venue and quote currency,4
+listing,table,venue,TEXT,yes,,,venue code,挂牌所在交易场所,Market on which the instrument is listed,一项证券在一个市场以一种币种的挂牌,An instrument listed in a venue and quote currency,4
+listing,table,quote_ccy,TEXT,yes,,,currency,挂牌报价币种，不决定公司报表币种,Trading currency independent of statement currency,一项证券在一个市场以一种币种的挂牌,An instrument listed in a venue and quote currency,4
+symbol_history,table,listing_id,TEXT,yes,1,listing.listing_id,ID,交易场所与报价币种范围内的挂牌键,Listing key at a venue in a quote currency,一条挂牌在一个有效区间内的代码,One symbol interval on a listing,4
+symbol_history,table,symbol,TEXT,yes,,,ticker,指定挂牌在有效区间内的展示代码,Trading symbol on this listing for the effective interval,一条挂牌在一个有效区间内的代码,One symbol interval on a listing,4
+symbol_history,table,valid_from,TEXT,yes,2,,date,有效区间起点，包含当日,Inclusive effective date,一条挂牌在一个有效区间内的代码,One symbol interval on a listing,4
+symbol_history,table,valid_to,TEXT,no,,,date / NULL,有效区间终点，不含当日。空值表示未给出结束日,Exclusive end. Null means no end supplied,一条挂牌在一个有效区间内的代码,One symbol interval on a listing,4
+symbol_history,table,source,TEXT,yes,,,source key,代码历史或行情的数据来源标记,Source for the symbol or price history,一条挂牌在一个有效区间内的代码,One symbol interval on a listing,4
+document,table,source_id,TEXT,yes,1,,ID,原件或模拟文件版本的唯一键,Unique source document version,同一主体发布的一版文件,One document version for one issuer,7
+document,table,issuer_id,TEXT,yes,,entity.entity_id,ID,承担发行责任或发布披露的主体,Entity issuing the instrument or document,同一主体发布的一版文件,One document version for one issuer,7
+document,table,form,TEXT,yes,,,code,文件类别，例如 10-K 或模拟持仓披露,Document class such as a 10-K or a simulated holdings filing,同一主体发布的一版文件,One document version for one issuer,7
+document,table,report_end,TEXT,yes,,,date,文件的报告期末，比较列可以更早,Reporting date of the document. Comparatives can be earlier,同一主体发布的一版文件,One document version for one issuer,7
+document,table,filed,TEXT,yes,,,date,来源文件的提交日，未必是最早新闻日,"Filing day, possibly later than an announcement",同一主体发布的一版文件,One document version for one issuer,7
+document,table,available_on,TEXT,yes,,,date,按本表约定可以采用这份记录的首日,First eligible date under the table’s rules,同一主体发布的一版文件,One document version for one issuer,7
+document,table,recorded_on,TEXT,yes,,,date,模拟进入本系统的日期，晚到会影响回放,Simulated local arrival date for replay,同一主体发布的一版文件,One document version for one issuer,7
+document,table,origin,TEXT,yes,,,code,disclosed 为披露摘录，simulation 为虚构,"Disclosed excerpt or simulation, as labeled",同一主体发布的一版文件,One document version for one issuer,7
+document,table,location,TEXT,yes,,,URI / path,原始文件链接、样本文件路径或模拟定位,"Document link, fixture path or simulated locator",同一主体发布的一版文件,One document version for one issuer,7
+metric,table,metric_id,TEXT,yes,1,,ID,受控的基础度量键，例如 sales 或 op,Governed base measure key such as sales or op,一项基础度量的期间类型和含义,One base measure and its period convention,8
+metric,table,period_type,TEXT,yes,,,code,duration 覆盖期间，instant 对应时点,Duration for flows or instant for balances,一项基础度量的期间类型和含义,One base measure and its period convention,8
+metric,table,description,TEXT,yes,,,text,基础指标的定义或原表说明,Base metric meaning or reported label,一项基础度量的期间类型和含义,One base measure and its period convention,8
+fact,table,fact_id,INTEGER,yes,1,,local ID,本库内定位事实的行号，跨库应另用业务键,Local fact row ID. Use business keys across databases,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,source_id,TEXT,yes,,document.source_id,ID,原件或模拟文件版本的唯一键,Unique source document version,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,metric_id,TEXT,yes,,metric.metric_id,ID,受控的基础度量键，例如 sales 或 op,Governed base measure key such as sales or op,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,start_key,TEXT,yes,,,date / blank,期间首日，空串专用于时点项目，不代表缺失,"Period start. Blank is reserved for instants, never missing dates",一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,end_on,TEXT,yes,,,date,金额所属期间最后一天，时点项目取当日,Last day of a period or instant date for balances,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,scope,TEXT,yes,,,dimension,报表主体范围，例如 group 为合并,Entity scope. Here group is consolidated,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,member,TEXT,yes,,,dimension,分部或维度成员，本例 all 表示总项,Segment or member. Here all denotes the total,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,currency,TEXT,yes,,,currency,金额对应的三字母币种,Three-letter currency of the amount,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,amount,INTEGER,yes,,,whole currency,已统一到整币的金额。不要再乘 source_scale,Amount in whole currency units. Scale is already applied,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,source_label,TEXT,yes,,,text,可回查的原始标签或行名,Original concept or line label for tracing,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,source_scale,INTEGER,yes,,,multiplier,原数乘此倍率得到整币金额，转换只做一次,"Multiplier to whole currency units, applied once at ingestion",一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+fact,table,map_version,TEXT,yes,,,version,从来源字段转为标准指标时采用的规则版本,Version mapping a source label to a canonical measure,一版来源中一个期间、维度与口径下的金额,"One amount by source version, period and dimensions",8
+history,view,issuer_id,TEXT,source,,,ID,承担发行责任或发布披露的主体,Entity issuing the instrument or document,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,form,TEXT,source,,,code,文件类别，例如 10-K 或模拟持仓披露,Document class such as a 10-K or a simulated holdings filing,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,report_end,TEXT,source,,,date,文件的报告期末，比较列可以更早,Reporting date of the document. Comparatives can be earlier,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,filed,TEXT,source,,,date,来源文件的提交日，未必是最早新闻日,"Filing day, possibly later than an announcement",一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,available_on,TEXT,source,,,date,按本表约定可以采用这份记录的首日,First eligible date under the table’s rules,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,recorded_on,TEXT,source,,,date,模拟进入本系统的日期，晚到会影响回放,Simulated local arrival date for replay,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,origin,TEXT,source,,,code,disclosed 为披露摘录，simulation 为虚构,"Disclosed excerpt or simulation, as labeled",一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,location,TEXT,source,,,URI / path,原始文件链接、样本文件路径或模拟定位,"Document link, fixture path or simulated locator",一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,fact_id,INTEGER,source,,,local ID,本库内定位事实的行号，跨库应另用业务键,Local fact row ID. Use business keys across databases,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,source_id,TEXT,source,,,ID,原件或模拟文件版本的唯一键,Unique source document version,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,metric_id,TEXT,source,,,ID,受控的基础度量键，例如 sales 或 op,Governed base measure key such as sales or op,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,start_key,TEXT,source,,,date / blank,期间首日，空串专用于时点项目，不代表缺失,"Period start. Blank is reserved for instants, never missing dates",一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,end_on,TEXT,source,,,date,金额所属期间最后一天，时点项目取当日,Last day of a period or instant date for balances,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,scope,TEXT,source,,,dimension,报表主体范围，例如 group 为合并,Entity scope. Here group is consolidated,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,member,TEXT,source,,,dimension,分部或维度成员，本例 all 表示总项,Segment or member. Here all denotes the total,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,currency,TEXT,source,,,currency,金额对应的三字母币种,Three-letter currency of the amount,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,amount,INTEGER,source,,,whole currency,已统一到整币的金额。不要再乘 source_scale,Amount in whole currency units. Scale is already applied,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,source_label,TEXT,source,,,text,可回查的原始标签或行名,Original concept or line label for tracing,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,source_scale,INTEGER,source,,,multiplier,原数乘此倍率得到整币金额，转换只做一次,"Multiplier to whole currency units, applied once at ingestion",一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+history,view,map_version,TEXT,source,,,version,从来源字段转为标准指标时采用的规则版本,Version mapping a source label to a canonical measure,一项事实附上其文件的时钟和来源,A fact enriched with its document clocks and source,7
+bar,table,listing_id,TEXT,yes,1,listing.listing_id,ID,交易场所与报价币种范围内的挂牌键,Listing key at a venue in a quote currency,一条挂牌某交易日的一种行情与来源,"One listing, day, price series and provider",10
+bar,table,trade_day,TEXT,yes,2,,date,按交易场所定义的交易日,Session date under venue rules,一条挂牌某交易日的一种行情与来源,"One listing, day, price series and provider",10
+bar,table,series,TEXT,yes,3,,code,原价、拆股调整或总回报序列,"Raw, split-adjusted or total-return series",一条挂牌某交易日的一种行情与来源,"One listing, day, price series and provider",10
+bar,table,close_cents,INTEGER,yes,,,cent / unit,每单位收盘价，货币见挂牌,Closing cents per unit in the listing currency,一条挂牌某交易日的一种行情与来源,"One listing, day, price series and provider",10
+bar,table,volume,INTEGER,no,,,units / NULL,指定序列的成交量，未知时保留空值,Units traded for this series. Null means unknown,一条挂牌某交易日的一种行情与来源,"One listing, day, price series and provider",10
+bar,table,source,TEXT,yes,4,,source key,代码历史或行情的数据来源标记,Source for the symbol or price history,一条挂牌某交易日的一种行情与来源,"One listing, day, price series and provider",10
+corporate_action,table,action_id,TEXT,yes,1,,ID,公司行动编号，重发时不重复应用,Corporate action identifier for replay control,一项证券的一次公司行动,One corporate action for an instrument,10
+corporate_action,table,instrument_id,TEXT,yes,,instrument.instrument_id,ID,证券或合约键，多条挂牌可共用,Instrument key shared by multiple listings,一项证券的一次公司行动,One corporate action for an instrument,10
+corporate_action,table,announced,TEXT,yes,,,date,公司行动公告日，区别于除权日,"Announcement date, distinct from ex-date",一项证券的一次公司行动,One corporate action for an instrument,10
+corporate_action,table,ex_date,TEXT,yes,,,date,本次公司行动的除权除息日,Ex-date for the action,一项证券的一次公司行动,One corporate action for an instrument,10
+corporate_action,table,shares_new,INTEGER,yes,,,shares,公司行动后比例中的新股数,New share count in the action ratio,一项证券的一次公司行动,One corporate action for an instrument,10
+corporate_action,table,shares_old,INTEGER,yes,,,shares,公司行动前比例中的原股数,Old share count in the action ratio,一项证券的一次公司行动,One corporate action for an instrument,10
+corporate_action,table,cash_old_cents,INTEGER,yes,,,cent / old share,每股旧股对应的现金分配，以分计,Cash per old share in cents,一项证券的一次公司行动,One corporate action for an instrument,10
+corporate_action,table,currency,TEXT,yes,,,currency,金额对应的三字母币种,Three-letter currency of the amount,一项证券的一次公司行动,One corporate action for an instrument,10
+mandate,table,fund_id,TEXT,yes,1,entity.entity_id,ID,基金主体。多个份额可以属于同一基金,Fund entity. Multiple classes can belong to it,一位经理在一只基金的一段任职及角色,One manager’s role over an interval for a fund,9
+mandate,table,manager_id,TEXT,yes,2,entity.entity_id,ID,管理人主体，可能有共同管理人,"Manager entity, possibly one of several",一位经理在一只基金的一段任职及角色,One manager’s role over an interval for a fund,9
+mandate,table,valid_from,TEXT,yes,4,,date,有效区间起点，包含当日,Inclusive effective date,一位经理在一只基金的一段任职及角色,One manager’s role over an interval for a fund,9
+mandate,table,valid_to,TEXT,no,,,date / NULL,有效区间终点，不含当日。空值表示未给出结束日,Exclusive end. Null means no end supplied,一位经理在一只基金的一段任职及角色,One manager’s role over an interval for a fund,9
+mandate,table,role,TEXT,yes,3,,code,任职角色，例如共同管理,"Manager role, such as co-manager",一位经理在一只基金的一段任职及角色,One manager’s role over an interval for a fund,9
+mandate,table,disclosed_on,TEXT,yes,,,date,该任职记录可公开获知的日期,Date the mandate record became public,一位经理在一只基金的一段任职及角色,One manager’s role over an interval for a fund,9
+holding,table,report_id,TEXT,yes,1,document.source_id,ID,披露持仓的文件版本编号,Document version containing a position,一份报告在一个持仓日披露的一项证券,One security at one portfolio date in a disclosure,9
+holding,table,portfolio_on,TEXT,yes,2,,date,被报告持仓所属的日期，另查披露日,Portfolio date. Look up disclosure separately,一份报告在一个持仓日披露的一项证券,One security at one portfolio date in a disclosure,9
+holding,table,instrument_id,TEXT,yes,3,instrument.instrument_id,ID,证券或合约键，多条挂牌可共用,Instrument key shared by multiple listings,一份报告在一个持仓日披露的一项证券,One security at one portfolio date in a disclosure,9
+holding,table,quantity,INTEGER,yes,,,units,报告列示的实际持仓数量,Number of units reported as held,一份报告在一个持仓日披露的一项证券,One security at one portfolio date in a disclosure,9
+holding,table,weight_ppm,INTEGER,yes,,,ppm,持仓权重乘一百万。除以一万得到百分数,Weight times a million. Divide by ten thousand for percent,一份报告在一个持仓日披露的一项证券,One security at one portfolio date in a disclosure,9
+nav,table,class_id,TEXT,yes,1,instrument.instrument_id,ID,具体基金份额类别，关联 instrument,Fund share class linked to instrument,一种份额在净值日、可用日下的一版净值,A share-class NAV for a valuation and availability date,9
+nav,table,value_on,TEXT,yes,2,,date,基金净值所属的估值日期,Valuation date of fund NAV,一种份额在净值日、可用日下的一版净值,A share-class NAV for a valuation and availability date,9
+nav,table,available_on,TEXT,yes,3,,date,按本表约定可以采用这份记录的首日,First eligible date under the table’s rules,一种份额在净值日、可用日下的一版净值,A share-class NAV for a valuation and availability date,9
+nav,table,nav_micros,INTEGER,yes,,,1e-6 / unit,单位净值乘一百万，以整数存储,Per-unit NAV multiplied by one million as an integer,一种份额在净值日、可用日下的一版净值,A share-class NAV for a valuation and availability date,9
+nav,table,distribution_micros,INTEGER,yes,,,1e-6 / unit,每份分配金额乘一百万，与净值使用同一尺度,"Distribution per unit scaled by one million, matching NAV",一种份额在净值日、可用日下的一版净值,A share-class NAV for a valuation and availability date,9
+nav,table,ccy,TEXT,yes,,,currency,净值的计价货币,Currency of fund value,一种份额在净值日、可用日下的一版净值,A share-class NAV for a valuation and availability date,9
+execution,table,portfolio,TEXT,yes,1,,ID,发生交易的投资组合标识,Portfolio in which the trade occurred,账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,venue_ref,TEXT,yes,2,,source key,执行回报的来源命名空间,Namespace of the execution feed,账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,fill_id,TEXT,yes,3,,ID,成交编号，需结合账户与回报来源去重,Fill ID scoped to portfolio and reporting source,账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,order_id,TEXT,yes,,,ID,原始委托标识，同一委托可分多笔成交,"Parent order, potentially filled in parts",账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,listing_id,TEXT,yes,,listing.listing_id,ID,交易场所与报价币种范围内的挂牌键,Listing key at a venue in a quote currency,账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,executed_utc,TEXT,yes,,,UTC,成交时刻，统一用 UTC 并保留 Z,Execution timestamp normalized to UTC with Z,账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,signed_quantity,INTEGER,yes,,,units,成交带符号数量，买入为正，卖出为负,"Signed fill units, positive for a buy",账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,price_cents,INTEGER,yes,,,cent / unit,成交的单位价格，分为金额基数,Fill price per unit in cents,账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+execution,table,fee_cents,INTEGER,yes,,,cent,本笔交易费用，按非负金额记录,Nonnegative execution fee in cents,账户在给定执行来源收到的一笔成交,One fill for a portfolio at a given execution source,10
+derivation,table,run_id,TEXT,yes,1,,ID,一次研究运行的唯一标识,Identifier of one research run,一次运行中，一条输入事实对一个输出的作用,One input fact’s role in a run’s output,8
+derivation,table,output_key,TEXT,yes,2,,key,本次计算产出的指标和期间标识,Identifier of the output metric and period in a run,一次运行中，一条输入事实对一个输出的作用,One input fact’s role in a run’s output,8
+derivation,table,rule_version,TEXT,yes,,,version,生成输出的计算规则版本,Version of the calculation producing the output,一次运行中，一条输入事实对一个输出的作用,One input fact’s role in a run’s output,8
+derivation,table,cutoff,TEXT,yes,,,date,生成派生指标时采用的观察日,Observation date used for derivation,一次运行中，一条输入事实对一个输出的作用,One input fact’s role in a run’s output,8
+derivation,table,role,TEXT,yes,3,,code,输入事实在计算中的角色，例如分子或分母,"Input role, such as numerator or denominator",一次运行中，一条输入事实对一个输出的作用,One input fact’s role in a run’s output,8
+derivation,table,fact_id,INTEGER,yes,4,fact.fact_id,local ID,本库内定位事实的行号，跨库应另用业务键,Local fact row ID. Use business keys across databases,一次运行中，一条输入事实对一个输出的作用,One input fact’s role in a run’s output,8
+annual,table,code,TEXT,yes,1,,study key,本研究内部公司简称，仅在固定样本中用作键,Study symbol used as a key only for this fixed universe,八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,fy,INTEGER,yes,2,,fiscal year,研究采用的财年标识，实际期末另列,Study fiscal year. The actual closing date is separate,八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,period_end,TEXT,yes,,,date,申报所载财年末，可能不在十二月最后一天,"Reported fiscal close, possibly before calendar year end",八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,filed,TEXT,yes,,,date,来源文件的提交日，未必是最早新闻日,"Filing day, possibly later than an announcement",八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,available,TEXT,yes,,,date,年报实验可用日，按申报日加一个日历日,Lab date one calendar day after filing,八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,revenue_usd,INTEGER,yes,,,USD,取自申报的整美元收入，本样本要求正数,"Reported revenue in whole USD, positive in this sample",八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,operating_usd,INTEGER,yes,,,USD,研究约定的营业利润，整美元，允许亏损,"Study operating profit in whole USD, losses allowed",八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,accession,TEXT,yes,,,ID,申报编号，保留开头的零和连字符,Accession with leading zeros and hyphens intact,八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,filing,TEXT,yes,,,URL,原始年度申报的主文件链接,Main annual filing URL,八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+annual,table,flag,TEXT,yes,,,code,已标注的业务边界事件。空字符串表示未标注,Selected scope-change flag. Blank means unflagged,八家公司样本内一家公司一个财年的初报,One first annual filing per firm and fiscal year in the eight-firm study,2
+discussion,table,code,TEXT,yes,1,annual.code,study key,本研究内部公司简称，仅在固定样本中用作键,Study symbol used as a key only for this fixed universe,匹配到一份原始申报的讨论段落计数,One discussion count record matched to its filing,12
+discussion,table,fy,INTEGER,yes,2,annual.fy,fiscal year,研究采用的财年标识，实际期末另列,Study fiscal year. The actual closing date is separate,匹配到一份原始申报的讨论段落计数,One discussion count record matched to its filing,12
+discussion,table,accession,TEXT,yes,,annual.accession,ID,申报编号，保留开头的零和连字符,Accession with leading zeros and hyphens intact,匹配到一份原始申报的讨论段落计数,One discussion count record matched to its filing,12
+discussion,table,sentences,INTEGER,yes,,,sentences,按规定边界与分句规则统计的总句数,Sentence total under the declared boundaries and splitter,匹配到一份原始申报的讨论段落计数,One discussion count record matched to its filing,12
+discussion,table,hits,INTEGER,yes,,,sentences,符合成本压力规则的句子数，上界为总句数,"Count of sentences matching the rule, bounded by total",匹配到一份原始申报的讨论段落计数,One discussion count record matched to its filing,12
+discussion,table,document,TEXT,yes,,,URL,实际统计管理层讨论的文件，可能是附件,"Document used for text counts, possibly an exhibit",匹配到一份原始申报的讨论段落计数,One discussion count record matched to its filing,12

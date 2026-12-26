@@ -1,0 +1,37 @@
+# Metric definition and unit test
+
+Worked example · appendix-g#units
+
+Source　https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm
+
+## 1. Name, version and intended reader
+
+Operating margin op_margin.v1 for analysts comparing two years on a common consolidated basis.
+
+## 2. Row grain and mandatory dimensions
+
+Issuer, fiscal year, consolidation, source version and cutoff. Retain document ID, currency and unit per input.
+
+## 3. Plain-language formula and order of operations
+
+Operating income divided by revenue for the same period. Normalize units first. Round to two percentage decimals only for display.
+
+## 4. Example and source locator
+
+KO 2024 Form 10-K, Item 8, USD millions. 9,992 ÷ 47,061 ≈ 21.23%.
+
+## 5. Handling missingness, conflicts and nonpositive bases
+
+This study uses missing, review and ineligible statuses respectively. Never substitute gross profit or a different period.
+
+## 6. Information clock and revisions
+
+Read the 2024 filing on 2025-02-21 under the lab rule. The 2023 column is a comparative. Pin originals for a separate first-filing study.
+
+## 7. A test for a silent error
+
+Reconcile the absolute amount of USD 9,992,000,000. Multiplying both inputs by a million escapes a ratio-only test.
+
+## 8. Ownership and migration
+
+Research reviews meaning. The data steward verifies provenance. Version changes in ownership or period and reconcile in parallel.

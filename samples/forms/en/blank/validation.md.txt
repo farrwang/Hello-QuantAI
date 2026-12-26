@@ -1,0 +1,25 @@
+# Model validation note
+
+## 1. Run identity and reproduction
+
+[Write here]
+
+## 2. Scoring population and exclusions
+
+[Write here]
+
+## 3. All results on a common metric
+
+[Write here]
+
+## 4. Primary comparison and strongest rival
+
+[Write here]
+
+## 5. Adverse evidence and sensitivity
+
+[Write here]
+
+## 6. Decision, boundary and trigger
+
+[Write here]

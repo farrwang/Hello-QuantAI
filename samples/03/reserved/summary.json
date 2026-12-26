@@ -1,0 +1,228 @@
+{
+  "changed": [],
+  "cutoff": "2025-06-30",
+  "diagnostics": {
+    "refit_excluding_grid": {
+      "augmented": 0.2978032123555327,
+      "better": 5,
+      "delta": 0.012812234019653847,
+      "event_rate": 0.625,
+      "events": 10,
+      "finance": 0.2849909783358789,
+      "n": 16,
+      "pending": 0,
+      "rate": 0.26167920524691357,
+      "resolved": 16
+    },
+    "refit_without_hsy": {
+      "augmented": 0.29994302975456183,
+      "better": 4,
+      "delta": 0.016102468432427686,
+      "event_rate": 0.5714285714285714,
+      "events": 8,
+      "finance": 0.28384056132213414,
+      "n": 14,
+      "pending": 0,
+      "rate": 0.26432476694381457,
+      "resolved": 14
+    },
+    "refit_without_scope_flags_ex_post": {
+      "augmented": 0.2832035049131278,
+      "better": 4,
+      "delta": 0.008724604224786811,
+      "event_rate": 0.6428571428571429,
+      "events": 9,
+      "finance": 0.27447890068834097,
+      "n": 14,
+      "pending": 0,
+      "rate": 0.25640056846267917,
+      "resolved": 14
+    },
+    "score_without_issuer": {
+      "CAT": {
+        "augmented": 0.2793670664300678,
+        "better": 5,
+        "delta": 0.009292424612708659,
+        "event_rate": 0.5714285714285714,
+        "events": 8,
+        "finance": 0.27007464181735913,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.258529403659612,
+        "resolved": 14
+      },
+      "CL": {
+        "augmented": 0.29097807352998734,
+        "better": 5,
+        "delta": 0.009576169910179566,
+        "event_rate": 0.5714285714285714,
+        "events": 8,
+        "finance": 0.28140190361980777,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.258529403659612,
+        "resolved": 14
+      },
+      "HSY": {
+        "augmented": 0.28536457063660453,
+        "better": 4,
+        "delta": 0.009883541401062615,
+        "event_rate": 0.5714285714285714,
+        "events": 8,
+        "finance": 0.2754810292355419,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.258529403659612,
+        "resolved": 14
+      },
+      "KMB": {
+        "augmented": 0.3017761483721646,
+        "better": 4,
+        "delta": 0.011205721653098083,
+        "event_rate": 0.6428571428571429,
+        "events": 9,
+        "finance": 0.2905704267190665,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.262497657627866,
+        "resolved": 14
+      },
+      "MMM": {
+        "augmented": 0.29301042915328884,
+        "better": 4,
+        "delta": 0.01120424665150539,
+        "event_rate": 0.6428571428571429,
+        "events": 9,
+        "finance": 0.28180618250178346,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.262497657627866,
+        "resolved": 14
+      },
+      "PEP": {
+        "augmented": 0.3028705721385844,
+        "better": 4,
+        "delta": 0.01170538446223068,
+        "event_rate": 0.6428571428571429,
+        "events": 9,
+        "finance": 0.2911651876763538,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.262497657627866,
+        "resolved": 14
+      },
+      "UNP": {
+        "augmented": 0.30438122223723546,
+        "better": 4,
+        "delta": 0.008465347056507606,
+        "event_rate": 0.6428571428571429,
+        "events": 9,
+        "finance": 0.2959158751807278,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.262497657627866,
+        "resolved": 14
+      },
+      "UPS": {
+        "augmented": 0.3006728229899024,
+        "better": 5,
+        "delta": 0.007160243053511817,
+        "event_rate": 0.7142857142857143,
+        "events": 10,
+        "finance": 0.29351257993639057,
+        "n": 14,
+        "pending": 0,
+        "rate": 0.2678548004850088,
+        "resolved": 14
+      }
+    },
+    "score_without_year": {
+      "2022": {
+        "augmented": 0.30954591558715355,
+        "better": 2,
+        "delta": 0.005620488556516843,
+        "event_rate": 0.875,
+        "events": 7,
+        "finance": 0.3039254270306367,
+        "n": 8,
+        "pending": 0,
+        "rate": 0.27953125,
+        "resolved": 8
+      },
+      "2023": {
+        "augmented": 0.2800593107848053,
+        "better": 3,
+        "delta": 0.014002781143684261,
+        "event_rate": 0.375,
+        "events": 3,
+        "finance": 0.26605652964112103,
+        "n": 8,
+        "pending": 0,
+        "rate": 0.24382716049382716,
+        "resolved": 8
+      }
+    }
+  },
+  "inputs": {
+    "algebra.py": "657b5eff0c5b311dfc3b486341d12bfe9643f3c5867d0bdd25639ffe5de9d4d7",
+    "cost_text.py": "62da6df6d051b8431f43b74f981bc4389963a5ab25391de306eeb3391ff60826",
+    "data/annual.csv": "08f380be048c874769a58c1532690cc4e3d1c2c47b5b6e2c47fe7249fa9dcb21",
+    "data/blocks.csv": "1f4058bb6a7daa29112a87bb270533db56ef079bf1f9348eff8c6e70e76f11c1",
+    "data/diagnostics.json": "2322822ca82164803ed58801da14be4492748e12536ca75c0690a9bd5a223fd0",
+    "data/management.csv": "389242cee08dc0d460120a4b445222828f9a4a63f1a3170c5f28af525a989f89",
+    "data/protocol.json": "0ccd2fa2231f8717bc9a0c50fa2b2ccb3919bae2ba8102453818a99cffec016c",
+    "forecast.py": "3bba770f0249f7148f81ced600e8c0a0cab2c1e95dd60d89960efdb07e3800d0",
+    "panel.py": "7d0e1d66ed5d33969d6e1beb9c3e3ce002b6a192f1a293529a23c06fe07d048e",
+    "scores.py": "2fd3ec5338010026cc273b5405d80a30f4e4bb2e7074a139f525a859ed9f3781",
+    "section_count.py": "bb0cf926848363c6fa776946010c9e056735feb6e0fad4d597b4bc84bcbcfc51"
+  },
+  "integrity": {
+    "blocks": 24825,
+    "filings": 104,
+    "grid_hits": 284,
+    "grid_sentences": 4237,
+    "hits": 2771,
+    "sections": 88,
+    "sentences": 46573
+  },
+  "pooled": {
+    "augmented": 0.29480261318597945,
+    "better": 5,
+    "delta": 0.009811634850100552,
+    "event_rate": 0.625,
+    "events": 10,
+    "finance": 0.2849909783358789,
+    "n": 16,
+    "pending": 0,
+    "rate": 0.26167920524691357,
+    "resolved": 16
+  },
+  "run": "0bac69ae7532",
+  "scope": "reserved",
+  "years": {
+    "2022": {
+      "augmented": 0.2800593107848053,
+      "better": 3,
+      "delta": 0.014002781143684261,
+      "event_rate": 0.375,
+      "events": 3,
+      "finance": 0.26605652964112103,
+      "n": 8,
+      "pending": 0,
+      "rate": 0.24382716049382716,
+      "resolved": 8
+    },
+    "2023": {
+      "augmented": 0.30954591558715355,
+      "better": 2,
+      "delta": 0.005620488556516843,
+      "event_rate": 0.875,
+      "events": 7,
+      "finance": 0.3039254270306367,
+      "n": 8,
+      "pending": 0,
+      "rate": 0.27953125,
+      "resolved": 8
+    }
+  }
+}

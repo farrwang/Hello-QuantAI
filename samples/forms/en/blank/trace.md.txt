@@ -1,0 +1,29 @@
+# Assistant failure replay
+
+## 1. Replay key and material type
+
+[Write here]
+
+## 2. Expected and observed, caller and operator
+
+[Write here]
+
+## 3. First divergence
+
+[Write here]
+
+## 4. Smallest counterfactual change
+
+[Write here]
+
+## 5. Fix and regression check
+
+[Write here]
+
+## 6. Access and externally visible data
+
+[Write here]
+
+## 7. Fallback and follow-up
+
+[Write here]

@@ -1,0 +1,19 @@
+{
+  "protocol": "annual-usd-1",
+  "query": {
+    "issuer": "KO",
+    "year": 2023,
+    "cutoff": "2025-02-21",
+    "mode": "first",
+    "clock": "system"
+  },
+  "status": "NO_ELIGIBLE_ORIGINAL",
+  "origin": "disclosed",
+  "missing": [
+    "sales",
+    "op"
+  ],
+  "margins": {},
+  "change_pp": null,
+  "facts": {}
+}

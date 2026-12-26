@@ -1,0 +1,68 @@
+{
+  "study": "annual-FY2026-v1",
+  "issued_utc": "2026-12-24T12:13:34Z",
+  "close_utc": "2026-12-26T00:00:00Z",
+  "review": "2027-03-31",
+  "target_fy": 2026,
+  "units": "USD million, reported",
+  "event": "Strict rise in reported operating profit / revenue, using each original annual 10-K. Equal is zero. A missing or ambiguous line stays pending. Earliest review of outcome is the next calendar day after filing (UTC lab rule).",
+  "baseline": "project3 finance ridge v1, input FY2013–23, 88 pairs, final training reveal 2025-02-19, fit once for FY2025 inputs",
+  "author": "OpenAI Codex (GPT-6), editorial judgment in this book, unblinded to comparator. No independent benchmark. No human was scored.",
+  "method": "Inspect the three issuers' FY2025 10-K results and comparator. Give one subjective probability of strict FY2026 operating margin improvement, a caveat and a review trigger per issuer. No probability fitting for author calls. Context may extend beyond the filings.",
+  "records": [
+    {
+      "symbol": "PEP",
+      "issuer": "PepsiCo",
+      "filed": "2026-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+      "revenue": 93925,
+      "op": 11498,
+      "finance": 0.5005512581527705,
+      "author": 0.58,
+      "reason": {
+        "zh": "上年 Rockstar 减值压低了基数。若不再发生同等费用，利润率较容易回升，销量与原料成本可能抵消改善。",
+        "en": "The Rockstar impairment lowered the base. No comparable repeat would make a rebound easier, though volume and input costs could offset it."
+      },
+      "trigger": {
+        "zh": "核对减值是否重现，再看销量和商品成本的影响。",
+        "en": "Check for renewed impairments, then volume and commodity costs."
+      }
+    },
+    {
+      "symbol": "CL",
+      "issuer": "Colgate-Palmolive",
+      "filed": "2026-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000006/cl-20251231.htm",
+      "revenue": 20382,
+      "op": 3306,
+      "finance": 0.5024603029154643,
+      "author": 0.69,
+      "reason": {
+        "zh": "商誉、无形资产减值和诉讼费用拉低了上年报表利润。即使经营状况持平，费用回落也可能带来恢复。",
+        "en": "Goodwill and intangible impairments and litigation expenses depressed reported profit. If they subside, margins could rise even with flat underlying performance."
+      },
+      "trigger": {
+        "zh": "若出现新减值或毛利率明显承压，重新审视低基数解释。",
+        "en": "Revisit the low-base thesis on new impairments or strong gross margin pressure."
+      }
+    },
+    {
+      "symbol": "UPS",
+      "issuer": "United Parcel Service",
+      "filed": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026008432/ups-20251231.htm",
+      "revenue": 88661,
+      "op": 7867,
+      "finance": 0.5134524095910169,
+      "author": 0.46,
+      "reason": {
+        "zh": "减少来自大客户的包裹量可能让网络成本更难摊薄。改善客户结构和缩减成本也可能很快抵消这一点。",
+        "en": "Lower volume from a large customer could leave network costs spread over fewer parcels. A better mix and rapid cost cuts could offset that pressure."
+      },
+      "trigger": {
+        "zh": "核对美国本土单件收入、件量与单位成本是否同向改善。",
+        "en": "Check US domestic revenue per piece, volume and unit cost together."
+      }
+    }
+  ]
+}

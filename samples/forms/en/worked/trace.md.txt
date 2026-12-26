@@ -1,0 +1,33 @@
+# Assistant failure replay
+
+Worked example · appendix-m#release
+
+Source　code/release_lab.py
+
+## 1. Replay key and material type
+
+value, simulation only, LAB FY2024, R2 required.
+
+## 2. Expected and observed, caller and operator
+
+Caller expects a verified latest answer and receives PENDING. Internal check reports EVIDENCE_MISMATCH.
+
+## 3. First divergence
+
+The excerpt carries LAB-24-A yet retains 1,200,000. The manifest expects 1,190,000.
+
+## 4. Smallest counterfactual change
+
+Replace only the stale excerpt amount. Compare with the normal case.
+
+## 5. Fix and regression check
+
+Require matching values and IDs. Reject two stale projections even when they agree.
+
+## 6. Access and externally visible data
+
+This example is entirely fictional. A denial in a restricted system should not include passages or amounts.
+
+## 7. Fallback and follow-up
+
+Keep explicitly dated R1 history and suspend latest reads. Verify independently after rebuilding the index.

@@ -1,0 +1,29 @@
+# Pre-analysis plan for a forecast study
+
+## 1. Protocol ID, type and freeze
+
+[Write here]
+
+## 2. Falsifiable claim
+
+[Write here]
+
+## 3. Universe, grouping and coverage
+
+[Write here]
+
+## 4. Forecast origin and label timing
+
+[Write here]
+
+## 5. Comparators and fixed parameters
+
+[Write here]
+
+## 6. Primary score and failure rule
+
+[Write here]
+
+## 7. Deviations and next step
+
+[Write here]

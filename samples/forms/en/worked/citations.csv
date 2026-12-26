@@ -1,0 +1,2 @@
+﻿claim_id,claim,cutoff,evidence_ids,locator,inputs_units_and_math,support,qualification,reviewer
+K-DEMO-01,KO operating income fell USD 1.319 billion in 2024.,2025-02-21,K23-profit + K24-profit,"Item 8, consolidated income statement","USD millions, 9992 minus 11311","Yes, both years supported.",2023 is the comparative in the 2024 filing.,Teaching example

@@ -1,0 +1,12 @@
+{
+  "flags": [],
+  "checks": [
+    "foreign_key",
+    "dates",
+    "same_day_versions",
+    "positive_sales",
+    "gross_profit_identity"
+  ],
+  "fact_count": 36,
+  "limits": "Synthetic ingestion times. Only selected whole-dollar facts, two entities."
+}

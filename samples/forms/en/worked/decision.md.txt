@@ -1,0 +1,29 @@
+# Research decision and review
+
+Worked example · project-final#defense
+
+Source　code/project4.py
+
+## 1. Mandate and allowed decision
+
+Teaching review. Decide whether the cost-pressure feature enters the next default forecast. No trading authority.
+
+## 2. Inputs, timing and shared sources
+
+Project 3’s sixteen paired scores and the discussion review draw on the same filings. They are not independent validations.
+
+## 3. Argument in favor
+
+Sentence-level traceability and some improved cases justify retaining it as a research lead.
+
+## 4. Objections and uncertainty
+
+Higher average loss, limited sample and changing composition. No stable market-wide conclusion follows.
+
+## 5. Decision and dissent
+
+Keep it as evidence outside the default forecast. The open question is whether matching segments improves performance.
+
+## 6. Next review, owner and reversal
+
+Research fixes new rules and data owners verify coverage. Revisit on consistent gains in new periods, disclosing the number of trials.

@@ -1,0 +1,25 @@
+# Fund and manager interview
+
+## 1. Fund, class, manager interval and review date
+
+[Write here]
+
+## 2. Benchmark and performance
+
+[Write here]
+
+## 3. Separate flows from performance
+
+[Write here]
+
+## 4. Verify close and holdings scope
+
+[Write here]
+
+## 5. Interview questions
+
+[Write here]
+
+## 6. Evidence needed and deferred conclusions
+
+[Write here]
