@@ -9,6 +9,7 @@ A bilingual guide to financial data, quantitative research and AI. Follow one pu
 | 学习入口 | 中文 | English |
 |---|---|---|
 | 全书目录 | [按章阅读](https://farrwang.github.io/Hello-QuantAI/contents.html) | [Contents](https://farrwang.github.io/Hello-QuantAI/en/contents.html) |
+| 持仓调查 | [基金经理真的加仓了吗？](https://farrwang.github.io/Hello-QuantAI/casebook.html) | [Holdings investigation](https://farrwang.github.io/Hello-QuantAI/en/casebook.html) |
 | 实验与代码 | [互动实验和下载](https://farrwang.github.io/Hello-QuantAI/resources.html#filing-labs) | [Labs and downloads](https://farrwang.github.io/Hello-QuantAI/en/resources.html#filing-labs) |
 | 52 周计划 | [每周学习任务](https://farrwang.github.io/Hello-QuantAI/appendix-j.html) | [Weekly plan](https://farrwang.github.io/Hello-QuantAI/en/appendix-j.html) |
 
